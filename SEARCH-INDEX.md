@@ -1,4 +1,4 @@
-﻿# 🔍 Complete Search Index (All 602 Q&As by Module & Category)
+﻿# 🔍 Complete Search Index (All 671 Q&As by Module & Category)
 
 > **GitHub Tip:** Press `Ctrl + F` (or `Cmd + F`) on this page, OR click GitHub's **Outline (☰)** icon at the top-left of this file to jump to any **Module** or **Category**.
 
@@ -287,6 +287,71 @@
 - [TP05 - Common TypeScript Errors and Tricky Interview Questions](./TypeScript/Answers/04%20-%20TypeScript%20in%20React%2C%20Node.js%20and%20Production/TP05%20-%20Common%20TypeScript%20Errors%20and%20Tricky%20Interview%20Questions.md)
 - [TP06 - Migrating a JavaScript Project to TypeScript Step by Step](./TypeScript/Answers/04%20-%20TypeScript%20in%20React%2C%20Node.js%20and%20Production/TP06%20-%20Migrating%20a%20JavaScript%20Project%20to%20TypeScript%20Step%20by%20Step.md)
 
+## DSA (45 Q&As)
+
+### 01 - Complexity, Arrays and Hashing (5)
+- [DA01 - Time and Space Complexity (Big-O Notation and JS Operations)](./DSA/Answers/01%20-%20Complexity%2C%20Arrays%20and%20Hashing/DA01%20-%20Time%20and%20Space%20Complexity%20%28Big-O%20Notation%20and%20JS%20Operations%29.md)
+- [DA02 - Two Sum, Contains Duplicate and Valid Anagram (HashMap Pattern)](./DSA/Answers/01%20-%20Complexity%2C%20Arrays%20and%20Hashing/DA02%20-%20Two%20Sum%2C%20Contains%20Duplicate%20and%20Valid%20Anagram%20%28HashMap%20Pattern%29.md)
+- [DA03 - Group Anagrams, Top K Frequent Elements and Longest Consecutive Sequence](./DSA/Answers/01%20-%20Complexity%2C%20Arrays%20and%20Hashing/DA03%20-%20Group%20Anagrams%2C%20Top%20K%20Frequent%20Elements%20and%20Longest%20Consecutive%20Sequence.md)
+- [DA04 - Product of Array Except Self and Kadanes Algorithm (Max Subarray)](./DSA/Answers/01%20-%20Complexity%2C%20Arrays%20and%20Hashing/DA04%20-%20Product%20of%20Array%20Except%20Self%20and%20Kadanes%20Algorithm%20%28Max%20Subarray%29.md)
+- [DA05 - Merge Intervals, Insert Interval and Meeting Rooms](./DSA/Answers/01%20-%20Complexity%2C%20Arrays%20and%20Hashing/DA05%20-%20Merge%20Intervals%2C%20Insert%20Interval%20and%20Meeting%20Rooms.md)
+
+### 02 - Two Pointers and Sliding Window (5)
+- [DS01 - Two Pointers Pattern (Valid Palindrome, Two Sum II, 3Sum)](./DSA/Answers/02%20-%20Two%20Pointers%20and%20Sliding%20Window/DS01%20-%20Two%20Pointers%20Pattern%20%28Valid%20Palindrome%2C%20Two%20Sum%20II%2C%203Sum%29.md)
+- [DS02 - Container With Most Water and Trapping Rain Water](./DSA/Answers/02%20-%20Two%20Pointers%20and%20Sliding%20Window/DS02%20-%20Container%20With%20Most%20Water%20and%20Trapping%20Rain%20Water.md)
+- [DS03 - Sliding Window Pattern (Fixed vs Variable Size and Buy Sell Stock)](./DSA/Answers/02%20-%20Two%20Pointers%20and%20Sliding%20Window/DS03%20-%20Sliding%20Window%20Pattern%20%28Fixed%20vs%20Variable%20Size%20and%20Buy%20Sell%20Stock%29.md)
+- [DS04 - Longest Substring Without Repeating Characters and Character Replacement](./DSA/Answers/02%20-%20Two%20Pointers%20and%20Sliding%20Window/DS04%20-%20Longest%20Substring%20Without%20Repeating%20Characters%20and%20Character%20Replacement.md)
+- [DS05 - Minimum Window Substring (Hard Sliding Window Template)](./DSA/Answers/02%20-%20Two%20Pointers%20and%20Sliding%20Window/DS05%20-%20Minimum%20Window%20Substring%20%28Hard%20Sliding%20Window%20Template%29.md)
+
+### 03 - Stack, Queue and Linked List (5)
+- [DL01 - Valid Parentheses, Min Stack and Evaluate Reverse Polish Notation](./DSA/Answers/03%20-%20Stack%2C%20Queue%20and%20Linked%20List/DL01%20-%20Valid%20Parentheses%2C%20Min%20Stack%20and%20Evaluate%20Reverse%20Polish%20Notation.md)
+- [DL02 - Monotonic Stack Pattern (Daily Temperatures, Next Greater Element, Histogram)](./DSA/Answers/03%20-%20Stack%2C%20Queue%20and%20Linked%20List/DL02%20-%20Monotonic%20Stack%20Pattern%20%28Daily%20Temperatures%2C%20Next%20Greater%20Element%2C%20Histogram%29.md)
+- [DL03 - Linked List Basics (Reverse Linked List, Merge Two Sorted Lists)](./DSA/Answers/03%20-%20Stack%2C%20Queue%20and%20Linked%20List/DL03%20-%20Linked%20List%20Basics%20%28Reverse%20Linked%20List%2C%20Merge%20Two%20Sorted%20Lists%29.md)
+- [DL04 - Fast and Slow Pointers (Cycle Detection, Middle Node, Remove Nth From End)](./DSA/Answers/03%20-%20Stack%2C%20Queue%20and%20Linked%20List/DL04%20-%20Fast%20and%20Slow%20Pointers%20%28Cycle%20Detection%2C%20Middle%20Node%2C%20Remove%20Nth%20From%20End%29.md)
+- [DL05 - LRU Cache Design (Map + Doubly Linked List in O(1))](./DSA/Answers/03%20-%20Stack%2C%20Queue%20and%20Linked%20List/DL05%20-%20LRU%20Cache%20Design%20%28Map%20%2B%20Doubly%20Linked%20List%20in%20O%281%29%29.md)
+
+### 04 - Binary Search and Backtracking (5)
+- [DB01 - Binary Search Template and Search in Rotated Sorted Array](./DSA/Answers/04%20-%20Binary%20Search%20and%20Backtracking/DB01%20-%20Binary%20Search%20Template%20and%20Search%20in%20Rotated%20Sorted%20Array.md)
+- [DB02 - Find Minimum in Rotated Sorted Array and Search 2D Matrix](./DSA/Answers/04%20-%20Binary%20Search%20and%20Backtracking/DB02%20-%20Find%20Minimum%20in%20Rotated%20Sorted%20Array%20and%20Search%202D%20Matrix.md)
+- [DB03 - Binary Search on Answer (Koko Eating Bananas, Ship Packages)](./DSA/Answers/04%20-%20Binary%20Search%20and%20Backtracking/DB03%20-%20Binary%20Search%20on%20Answer%20%28Koko%20Eating%20Bananas%2C%20Ship%20Packages%29.md)
+- [DB04 - Recursion and Backtracking Template (Subsets, Permutations)](./DSA/Answers/04%20-%20Binary%20Search%20and%20Backtracking/DB04%20-%20Recursion%20and%20Backtracking%20Template%20%28Subsets%2C%20Permutations%29.md)
+- [DB05 - Combination Sum, Word Search and N-Queens (Backtracking)](./DSA/Answers/04%20-%20Binary%20Search%20and%20Backtracking/DB05%20-%20Combination%20Sum%2C%20Word%20Search%20and%20N-Queens%20%28Backtracking%29.md)
+
+### 05 - Trees and Binary Search Trees (5)
+- [DT01 - Binary Tree Traversals (DFS Pre, In, Post and BFS Level Order)](./DSA/Answers/05%20-%20Trees%20and%20Binary%20Search%20Trees/DT01%20-%20Binary%20Tree%20Traversals%20%28DFS%20Pre%2C%20In%2C%20Post%20and%20BFS%20Level%20Order%29.md)
+- [DT02 - Max Depth, Invert Tree, Same Tree and Subtree of Another Tree](./DSA/Answers/05%20-%20Trees%20and%20Binary%20Search%20Trees/DT02%20-%20Max%20Depth%2C%20Invert%20Tree%2C%20Same%20Tree%20and%20Subtree%20of%20Another%20Tree.md)
+- [DT03 - Diameter of Binary Tree, Balanced Tree and Right Side View](./DSA/Answers/05%20-%20Trees%20and%20Binary%20Search%20Trees/DT03%20-%20Diameter%20of%20Binary%20Tree%2C%20Balanced%20Tree%20and%20Right%20Side%20View.md)
+- [DT04 - Validate BST, Kth Smallest in BST and Lowest Common Ancestor (LCA)](./DSA/Answers/05%20-%20Trees%20and%20Binary%20Search%20Trees/DT04%20-%20Validate%20BST%2C%20Kth%20Smallest%20in%20BST%20and%20Lowest%20Common%20Ancestor%20%28LCA%29.md)
+- [DT05 - Construct Tree from Preorder-Inorder and Serialize-Deserialize Tree](./DSA/Answers/05%20-%20Trees%20and%20Binary%20Search%20Trees/DT05%20-%20Construct%20Tree%20from%20Preorder-Inorder%20and%20Serialize-Deserialize%20Tree.md)
+
+### 06 - Heaps, Priority Queue and Tries (5)
+- [DH01 - Heap (Min-Heap and Max-Heap) Implementation in JavaScript](./DSA/Answers/06%20-%20Heaps%2C%20Priority%20Queue%20and%20Tries/DH01%20-%20Heap%20%28Min-Heap%20and%20Max-Heap%29%20Implementation%20in%20JavaScript.md)
+- [DH02 - Kth Largest Element and Top K Frequent (Heap vs QuickSelect)](./DSA/Answers/06%20-%20Heaps%2C%20Priority%20Queue%20and%20Tries/DH02%20-%20Kth%20Largest%20Element%20and%20Top%20K%20Frequent%20%28Heap%20vs%20QuickSelect%29.md)
+- [DH03 - Merge K Sorted Lists and Find Median from Data Stream](./DSA/Answers/06%20-%20Heaps%2C%20Priority%20Queue%20and%20Tries/DH03%20-%20Merge%20K%20Sorted%20Lists%20and%20Find%20Median%20from%20Data%20Stream.md)
+- [DH04 - Task Scheduler and K Closest Points to Origin](./DSA/Answers/06%20-%20Heaps%2C%20Priority%20Queue%20and%20Tries/DH04%20-%20Task%20Scheduler%20and%20K%20Closest%20Points%20to%20Origin.md)
+- [DH05 - Trie (Prefix Tree) Implementation and Word Search II](./DSA/Answers/06%20-%20Heaps%2C%20Priority%20Queue%20and%20Tries/DH05%20-%20Trie%20%28Prefix%20Tree%29%20Implementation%20and%20Word%20Search%20II.md)
+
+### 07 - Graphs and Shortest Paths (5)
+- [DG01 - Graph Representation, BFS and DFS (Number of Islands, Clone Graph)](./DSA/Answers/07%20-%20Graphs%20and%20Shortest%20Paths/DG01%20-%20Graph%20Representation%2C%20BFS%20and%20DFS%20%28Number%20of%20Islands%2C%20Clone%20Graph%29.md)
+- [DG02 - Cycle Detection in Directed and Undirected Graphs](./DSA/Answers/07%20-%20Graphs%20and%20Shortest%20Paths/DG02%20-%20Cycle%20Detection%20in%20Directed%20and%20Undirected%20Graphs.md)
+- [DG03 - Topological Sort (Kahn BFS Algorithm and Course Schedule I-II)](./DSA/Answers/07%20-%20Graphs%20and%20Shortest%20Paths/DG03%20-%20Topological%20Sort%20%28Kahn%20BFS%20Algorithm%20and%20Course%20Schedule%20I-II%29.md)
+- [DG04 - Union-Find (Disjoint Set Union - Path Compression and Rank)](./DSA/Answers/07%20-%20Graphs%20and%20Shortest%20Paths/DG04%20-%20Union-Find%20%28Disjoint%20Set%20Union%20-%20Path%20Compression%20and%20Rank%29.md)
+- [DG05 - Shortest Path Algorithms (Dijkstra and Bellman-Ford)](./DSA/Answers/07%20-%20Graphs%20and%20Shortest%20Paths/DG05%20-%20Shortest%20Path%20Algorithms%20%28Dijkstra%20and%20Bellman-Ford%29.md)
+
+### 08 - Dynamic Programming and Greedy (5)
+- [DP01 - Dynamic Programming Intro (Climbing Stairs, House Robber)](./DSA/Answers/08%20-%20Dynamic%20Programming%20and%20Greedy/DP01%20-%20Dynamic%20Programming%20Intro%20%28Climbing%20Stairs%2C%20House%20Robber%29.md)
+- [DP02 - 1D DP Classics (Coin Change, Longest Increasing Subsequence, Word Break)](./DSA/Answers/08%20-%20Dynamic%20Programming%20and%20Greedy/DP02%20-%201D%20DP%20Classics%20%28Coin%20Change%2C%20Longest%20Increasing%20Subsequence%2C%20Word%20Break%29.md)
+- [DP03 - 2D Grid DP (Unique Paths, Minimum Path Sum, Edit Distance)](./DSA/Answers/08%20-%20Dynamic%20Programming%20and%20Greedy/DP03%20-%202D%20Grid%20DP%20%28Unique%20Paths%2C%20Minimum%20Path%20Sum%2C%20Edit%20Distance%29.md)
+- [DP04 - 0-1 Knapsack, Partition Equal Subset Sum and LCS](./DSA/Answers/08%20-%20Dynamic%20Programming%20and%20Greedy/DP04%20-%200-1%20Knapsack%2C%20Partition%20Equal%20Subset%20Sum%20and%20LCS.md)
+- [DP05 - Greedy Algorithms (Jump Game I-II, Gas Station, Non-Overlapping Intervals)](./DSA/Answers/08%20-%20Dynamic%20Programming%20and%20Greedy/DP05%20-%20Greedy%20Algorithms%20%28Jump%20Game%20I-II%2C%20Gas%20Station%2C%20Non-Overlapping%20Intervals%29.md)
+
+### 09 - Bit Manipulation, Strings and Advanced Trees (5)
+- [DX01 - Bit Manipulation Classics (XOR Single Number, Counting Bits, Power of Two)](./DSA/Answers/09%20-%20Bit%20Manipulation%2C%20Strings%20and%20Advanced%20Trees/DX01%20-%20Bit%20Manipulation%20Classics%20%28XOR%20Single%20Number%2C%20Counting%20Bits%2C%20Power%20of%20Two%29.md)
+- [DX02 - String Algorithms (Longest Palindromic Substring, KMP and Rabin-Karp)](./DSA/Answers/09%20-%20Bit%20Manipulation%2C%20Strings%20and%20Advanced%20Trees/DX02%20-%20String%20Algorithms%20%28Longest%20Palindromic%20Substring%2C%20KMP%20and%20Rabin-Karp%29.md)
+- [DX03 - Segment Tree and Fenwick Tree (Range Queries and Point Updates)](./DSA/Answers/09%20-%20Bit%20Manipulation%2C%20Strings%20and%20Advanced%20Trees/DX03%20-%20Segment%20Tree%20and%20Fenwick%20Tree%20%28Range%20Queries%20and%20Point%20Updates%29.md)
+- [DX04 - Matrix and Spiral Traversal (Rotate Image, Set Matrix Zeroes, Spiral Matrix)](./DSA/Answers/09%20-%20Bit%20Manipulation%2C%20Strings%20and%20Advanced%20Trees/DX04%20-%20Matrix%20and%20Spiral%20Traversal%20%28Rotate%20Image%2C%20Set%20Matrix%20Zeroes%2C%20Spiral%20Matrix%29.md)
+- [DX05 - Math, Primes and Shuffling (Pow(x, n), Sieve, Fisher-Yates Shuffle)](./DSA/Answers/09%20-%20Bit%20Manipulation%2C%20Strings%20and%20Advanced%20Trees/DX05%20-%20Math%2C%20Primes%20and%20Shuffling%20%28Pow%28x%2C%20n%29%2C%20Sieve%2C%20Fisher-Yates%20Shuffle%29.md)
+
 ## SQL (95 Q&As)
 
 ### 01 - SQL Fundamentals (8)
@@ -507,6 +572,40 @@
 - [MIQ05 - Inventory Deduction Safely Without Overselling](./MongoDB/Answers/11%20-%20Top%20Interview%20Queries%20and%20Scenarios/MIQ05%20-%20Inventory%20Deduction%20Safely%20Without%20Overselling.md)
 - [MIQ06 - Debugging a Slow MongoDB Query in Interview](./MongoDB/Answers/11%20-%20Top%20Interview%20Queries%20and%20Scenarios/MIQ06%20-%20Debugging%20a%20Slow%20MongoDB%20Query%20in%20Interview.md)
 - [MIQ07 - MongoDB Common Commands Cheat Sheet](./MongoDB/Answers/11%20-%20Top%20Interview%20Queries%20and%20Scenarios/MIQ07%20-%20MongoDB%20Common%20Commands%20Cheat%20Sheet.md)
+
+## System-Design (24 Q&As)
+
+### 01 - System Design Building Blocks (6)
+- [SD01 - How to Approach Any System Design Interview (4-Step Framework & Capacity Estimation)](./System-Design/Answers/01%20-%20System%20Design%20Building%20Blocks/SD01%20-%20How%20to%20Approach%20Any%20System%20Design%20Interview%20%284-Step%20Framework%20%26%20Capacity%20Estimation%29.md)
+- [SD02 - Scalability, Vertical vs Horizontal Scaling and Load Balancers (L4 vs L7)](./System-Design/Answers/01%20-%20System%20Design%20Building%20Blocks/SD02%20-%20Scalability%2C%20Vertical%20vs%20Horizontal%20Scaling%20and%20Load%20Balancers%20%28L4%20vs%20L7%29.md)
+- [SD03 - CAP Theorem, PACELC and Consistency Models (Strong vs Eventual)](./System-Design/Answers/01%20-%20System%20Design%20Building%20Blocks/SD03%20-%20CAP%20Theorem%2C%20PACELC%20and%20Consistency%20Models%20%28Strong%20vs%20Eventual%29.md)
+- [SD04 - Consistent Hashing and Database Sharding Strategies](./System-Design/Answers/01%20-%20System%20Design%20Building%20Blocks/SD04%20-%20Consistent%20Hashing%20and%20Database%20Sharding%20Strategies.md)
+- [SD05 - Caching Strategies, CDN and Rate Limiter Algorithms](./System-Design/Answers/01%20-%20System%20Design%20Building%20Blocks/SD05%20-%20Caching%20Strategies%2C%20CDN%20and%20Rate%20Limiter%20Algorithms.md)
+- [SD06 - Message Queues, Event-Driven Architecture, Idempotency and Saga Pattern](./System-Design/Answers/01%20-%20System%20Design%20Building%20Blocks/SD06%20-%20Message%20Queues%2C%20Event-Driven%20Architecture%2C%20Idempotency%20and%20Saga%20Pattern.md)
+
+### 02 - Classic HLD Systems (6)
+- [SH01 - Design a URL Shortener (TinyURL - Scale, Hashing, Caching)](./System-Design/Answers/02%20-%20Classic%20HLD%20Systems/SH01%20-%20Design%20a%20URL%20Shortener%20%28TinyURL%20-%20Scale%2C%20Hashing%2C%20Caching%29.md)
+- [SH02 - Design a Distributed Rate Limiter (Redis, Algorithms, Edge)](./System-Design/Answers/02%20-%20Classic%20HLD%20Systems/SH02%20-%20Design%20a%20Distributed%20Rate%20Limiter%20%28Redis%2C%20Algorithms%2C%20Edge%29.md)
+- [SH03 - Design a Real-Time Chat System (WhatsApp - WebSockets, Presence, Delivery)](./System-Design/Answers/02%20-%20Classic%20HLD%20Systems/SH03%20-%20Design%20a%20Real-Time%20Chat%20System%20%28WhatsApp%20-%20WebSockets%2C%20Presence%2C%20Delivery%29.md)
+- [SH04 - Design a Video Streaming Platform (Netflix - Upload, Transcoding, CDN)](./System-Design/Answers/02%20-%20Classic%20HLD%20Systems/SH04%20-%20Design%20a%20Video%20Streaming%20Platform%20%28Netflix%20-%20Upload%2C%20Transcoding%2C%20CDN%29.md)
+- [SH05 - Design a Notification System (Push, Email, SMS, Priority Queues, DLQ)](./System-Design/Answers/02%20-%20Classic%20HLD%20Systems/SH05%20-%20Design%20a%20Notification%20System%20%28Push%2C%20Email%2C%20SMS%2C%20Priority%20Queues%2C%20DLQ%29.md)
+- [SH06 - Design a News Feed or Instagram (Fan-Out on Write vs Read)](./System-Design/Answers/02%20-%20Classic%20HLD%20Systems/SH06%20-%20Design%20a%20News%20Feed%20or%20Instagram%20%28Fan-Out%20on%20Write%20vs%20Read%29.md)
+
+### 03 - Senior HLD Systems (6)
+- [SS01 - Design an E-Commerce Flash Sale and Inventory Locking System](./System-Design/Answers/03%20-%20Senior%20HLD%20Systems/SS01%20-%20Design%20an%20E-Commerce%20Flash%20Sale%20and%20Inventory%20Locking%20System.md)
+- [SS02 - Design a Payment System and Double-Entry Ledger (Idempotency, Outbox)](./System-Design/Answers/03%20-%20Senior%20HLD%20Systems/SS02%20-%20Design%20a%20Payment%20System%20and%20Double-Entry%20Ledger%20%28Idempotency%2C%20Outbox%29.md)
+- [SS03 - Design Ticketmaster or BookMyShow (Seat Locking & Concurrency)](./System-Design/Answers/03%20-%20Senior%20HLD%20Systems/SS03%20-%20Design%20Ticketmaster%20or%20BookMyShow%20%28Seat%20Locking%20%26%20Concurrency%29.md)
+- [SS04 - Design Uber or Ride-Sharing (Geospatial Indexing, Quadtree, H3)](./System-Design/Answers/03%20-%20Senior%20HLD%20Systems/SS04%20-%20Design%20Uber%20or%20Ride-Sharing%20%28Geospatial%20Indexing%2C%20Quadtree%2C%20H3%29.md)
+- [SS05 - Design Autocomplete or Search Typeahead (Trie, Redis, Debouncing)](./System-Design/Answers/03%20-%20Senior%20HLD%20Systems/SS05%20-%20Design%20Autocomplete%20or%20Search%20Typeahead%20%28Trie%2C%20Redis%2C%20Debouncing%29.md)
+- [SS06 - Design a Distributed Job Scheduler or Web Crawler](./System-Design/Answers/03%20-%20Senior%20HLD%20Systems/SS06%20-%20Design%20a%20Distributed%20Job%20Scheduler%20or%20Web%20Crawler.md)
+
+### 04 - LLD and Architecture Patterns (6)
+- [SL01 - SOLID Principles in TypeScript and Node.js (with Examples)](./System-Design/Answers/04%20-%20LLD%20and%20Architecture%20Patterns/SL01%20-%20SOLID%20Principles%20in%20TypeScript%20and%20Node.js%20%28with%20Examples%29.md)
+- [SL02 - Essential Design Patterns (Singleton, Factory, Strategy, Observer, Adapter)](./System-Design/Answers/04%20-%20LLD%20and%20Architecture%20Patterns/SL02%20-%20Essential%20Design%20Patterns%20%28Singleton%2C%20Factory%2C%20Strategy%2C%20Observer%2C%20Adapter%29.md)
+- [SL03 - Clean Architecture, Repository Pattern and Service Layer](./System-Design/Answers/04%20-%20LLD%20and%20Architecture%20Patterns/SL03%20-%20Clean%20Architecture%2C%20Repository%20Pattern%20and%20Service%20Layer.md)
+- [SL04 - LLD - Design a Parking Lot System (Classes and State)](./System-Design/Answers/04%20-%20LLD%20and%20Architecture%20Patterns/SL04%20-%20LLD%20-%20Design%20a%20Parking%20Lot%20System%20%28Classes%20and%20State%29.md)
+- [SL05 - LLD - Design a Splitwise or Expense Sharing System](./System-Design/Answers/04%20-%20LLD%20and%20Architecture%20Patterns/SL05%20-%20LLD%20-%20Design%20a%20Splitwise%20or%20Expense%20Sharing%20System.md)
+- [SL06 - API Design Trade-offs (REST vs GraphQL vs gRPC vs WebSockets)](./System-Design/Answers/04%20-%20LLD%20and%20Architecture%20Patterns/SL06%20-%20API%20Design%20Trade-offs%20%28REST%20vs%20GraphQL%20vs%20gRPC%20vs%20WebSockets%29.md)
 
 ## FullStack-Scenario-Logic (40 Q&As)
 

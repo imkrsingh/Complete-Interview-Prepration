@@ -1,7 +1,7 @@
 # Complete Interview Preparation — Master Roadmap
 
 > **Target Role:** Backend / MERN / Full-Stack Developer (**0 – 5 Years Experience**)  
-> **Total Content:** **602 Q&A Files** across **11 Modules** (every answer includes Simple Interview Answer, Key Points, Examples, and Hindi Summary).
+> **Total Content:** **671 Q&A Files** across **13 Modules** (every answer includes Simple Interview Answer, Key Points, Examples, and Hindi Summary).
 
 ---
 
@@ -26,6 +26,8 @@ Open [SEARCH-INDEX.md](./SEARCH-INDEX.md) on GitHub and press `Ctrl + F` (or `Cm
 | 9 | **Azure (Cloud & Deployment)** | 24 | [Azure-Interview-Questions.md](./Azure/Azure-Interview-Questions.md) | [Priority Guide](./Azure/00%20-%20Priority%20Guide/README.md) |
 | 10 | **AI & GenAI (LLMs, RAG, Agents)** | 42 | [AI-Interview-Questions.md](./AI/AI-Interview-Questions.md) | [Priority Guide](./AI/00%20-%20Priority%20Guide/README.md) |
 | 11 | **TypeScript (Full-Stack)** | 24 | [TypeScript-Interview-Questions.md](./TypeScript/TypeScript-Interview-Questions.md) | [Priority Guide](./TypeScript/00%20-%20Priority%20Guide/README.md) |
+| 12 | **System Design (HLD + LLD)** | 24 | [System-Design-Interview-Questions.md](./System-Design/System-Design-Interview-Questions.md) | [Priority Guide](./System-Design/00%20-%20Priority%20Guide/README.md) |
+| 13 | **DSA (All Patterns in JS/TS)** | 45 | [DSA-Interview-Questions.md](./DSA/DSA-Interview-Questions.md) | [Priority Guide](./DSA/00%20-%20Priority%20Guide/README.md) |
 
 ---
 
@@ -45,6 +47,7 @@ flowchart LR
   - [Output and Coding Practice](./Node/Answers/19%20-%20Output%20and%20Coding%20Practice)
   - [JavaScript Logic & Coding Problems](./FullStack-Scenario-Logic/Answers/05%20-%20JavaScript%20Logic%20and%20Coding%20Problems)
 - **TypeScript:** [TypeScript-Interview-Questions.md](./TypeScript/TypeScript-Interview-Questions.md) (Fundamentals & Narrowing → Generics & Utility Types → Express, React & Zod)
+- **DSA (All Patterns):** [DSA-Interview-Questions.md](./DSA/DSA-Interview-Questions.md) ([Pattern Cheat Sheet](./DSA/01%20-%20Pattern%20Recognition%20Cheat%20Sheet.md) · Arrays/Sliding Window → Stack/LL/LRU → Binary Search/Backtracking → Trees/Heaps/Tries → Graphs/DP)
 - **Git & GitHub:** [Git-GitHub Index](./Git-GitHub/Git-GitHub-Interview-Questions.md) (Fundamentals → Branching/Rebasing → Undoing Changes → PR Workflows)
 
 ### Phase 2: Backend Core — Node.js & Express.js (Days 6–14)
@@ -88,6 +91,7 @@ flowchart LR
   - Database & Caching (Stale Cache, Connection Pool Exhaustion)
   - Frontend & Full-Stack (JWT Storage, S3 Presigned URLs)
   - Git, Docker & DevOps Incidents
+- **System Design (HLD & LLD):** [System-Design-Interview-Questions.md](./System-Design/System-Design-Interview-Questions.md) (Building Blocks → URL Shortener, WhatsApp, Netflix → Flash Sale, Payment Ledger, Uber → SOLID & LLD)
 - **Project Walkthrough Prep:** [Project-Based Interview Questions](./Node/Answers/17%20-%20Project-Based%20Interview%20Questions)
 
 ---
@@ -100,7 +104,7 @@ Har module ke sirf **`HIGH - Must Prepare.md`** + **Full-Stack Scenarios** cover
 - **Day 3:** [SQL HIGH](./SQL/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
 - **Day 4:** [MongoDB HIGH](./MongoDB/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
 - **Day 5:** [Redis HIGH](./Redis/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Docker HIGH](./Docker/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Git HIGH](./Git-GitHub/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [AWS HIGH](./AWS/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Azure HIGH](./Azure/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
-- **Day 6–7:** [FullStack-Scenario-Logic HIGH](./FullStack-Scenario-Logic/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [AI HIGH](./AI/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + Project-Based Questions
+- **Day 6–7:** [FullStack-Scenario-Logic HIGH](./FullStack-Scenario-Logic/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [AI HIGH](./AI/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [System Design HIGH](./System-Design/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [DSA HIGH](./DSA/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + Project-Based Questions
 
 ---
 

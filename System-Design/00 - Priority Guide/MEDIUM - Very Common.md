@@ -1,0 +1,11 @@
+# 🟡 MEDIUM Priority — Very Common (System Design)
+
+1. [SD02 - Scalability, Vertical vs Horizontal Scaling and Load Balancers (L4 vs L7)](../Answers/01%20-%20System%20Design%20Building%20Blocks/SD02%20-%20Scalability%2C%20Vertical%20vs%20Horizontal%20Scaling%20and%20Load%20Balancers%20%28L4%20vs%20L7%29.md)
+2. [SD04 - Consistent Hashing and Database Sharding Strategies](../Answers/01%20-%20System%20Design%20Building%20Blocks/SD04%20-%20Consistent%20Hashing%20and%20Database%20Sharding%20Strategies.md)
+3. [SD06 - Message Queues, Event-Driven Architecture, Idempotency and Saga Pattern](../Answers/01%20-%20System%20Design%20Building%20Blocks/SD06%20-%20Message%20Queues%2C%20Event-Driven%20Architecture%2C%20Idempotency%20and%20Saga%20Pattern.md)
+4. [SH04 - Design a Video Streaming Platform (Netflix - Upload, Transcoding, CDN)](../Answers/02%20-%20Classic%20HLD%20Systems/SH04%20-%20Design%20a%20Video%20Streaming%20Platform%20%28Netflix%20-%20Upload%2C%20Transcoding%2C%20CDN%29.md)
+5. [SH06 - Design a News Feed or Instagram (Fan-Out on Write vs Read)](../Answers/02%20-%20Classic%20HLD%20Systems/SH06%20-%20Design%20a%20News%20Feed%20or%20Instagram%20%28Fan-Out%20on%20Write%20vs%20Read%29.md)
+6. [SS01 - Design an E-Commerce Flash Sale and Inventory Locking System](../Answers/03%20-%20Senior%20HLD%20Systems/SS01%20-%20Design%20an%20E-Commerce%20Flash%20Sale%20and%20Inventory%20Locking%20System.md)
+7. [SS03 - Design Ticketmaster or BookMyShow (Seat Locking & Concurrency)](../Answers/03%20-%20Senior%20HLD%20Systems/SS03%20-%20Design%20Ticketmaster%20or%20BookMyShow%20%28Seat%20Locking%20%26%20Concurrency%29.md)
+8. [SL02 - Essential Design Patterns (Singleton, Factory, Strategy, Observer, Adapter)](../Answers/04%20-%20LLD%20and%20Architecture%20Patterns/SL02%20-%20Essential%20Design%20Patterns%20%28Singleton%2C%20Factory%2C%20Strategy%2C%20Observer%2C%20Adapter%29.md)
+9. [SL06 - API Design Trade-offs (REST vs GraphQL vs gRPC vs WebSockets)](../Answers/04%20-%20LLD%20and%20Architecture%20Patterns/SL06%20-%20API%20Design%20Trade-offs%20%28REST%20vs%20GraphQL%20vs%20gRPC%20vs%20WebSockets%29.md)

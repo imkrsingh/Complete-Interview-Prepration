@@ -1,0 +1,11 @@
+# 🔴 HIGH Priority — Must Prepare (System Design)
+
+1. [SD01 - How to Approach Any System Design Interview (4-Step Framework & Capacity Estimation)](../Answers/01%20-%20System%20Design%20Building%20Blocks/SD01%20-%20How%20to%20Approach%20Any%20System%20Design%20Interview%20%284-Step%20Framework%20%26%20Capacity%20Estimation%29.md)
+2. [SD03 - CAP Theorem, PACELC and Consistency Models (Strong vs Eventual)](../Answers/01%20-%20System%20Design%20Building%20Blocks/SD03%20-%20CAP%20Theorem%2C%20PACELC%20and%20Consistency%20Models%20%28Strong%20vs%20Eventual%29.md)
+3. [SD05 - Caching Strategies, CDN and Rate Limiter Algorithms](../Answers/01%20-%20System%20Design%20Building%20Blocks/SD05%20-%20Caching%20Strategies%2C%20CDN%20and%20Rate%20Limiter%20Algorithms.md)
+4. [SH01 - Design a URL Shortener (TinyURL - Scale, Hashing, Caching)](../Answers/02%20-%20Classic%20HLD%20Systems/SH01%20-%20Design%20a%20URL%20Shortener%20%28TinyURL%20-%20Scale%2C%20Hashing%2C%20Caching%29.md)
+5. [SH02 - Design a Distributed Rate Limiter (Redis, Algorithms, Edge)](../Answers/02%20-%20Classic%20HLD%20Systems/SH02%20-%20Design%20a%20Distributed%20Rate%20Limiter%20%28Redis%2C%20Algorithms%2C%20Edge%29.md)
+6. [SH03 - Design a Real-Time Chat System (WhatsApp - WebSockets, Presence, Delivery)](../Answers/02%20-%20Classic%20HLD%20Systems/SH03%20-%20Design%20a%20Real-Time%20Chat%20System%20%28WhatsApp%20-%20WebSockets%2C%20Presence%2C%20Delivery%29.md)
+7. [SH05 - Design a Notification System (Push, Email, SMS, Priority Queues, DLQ)](../Answers/02%20-%20Classic%20HLD%20Systems/SH05%20-%20Design%20a%20Notification%20System%20%28Push%2C%20Email%2C%20SMS%2C%20Priority%20Queues%2C%20DLQ%29.md)
+8. [SS02 - Design a Payment System and Double-Entry Ledger (Idempotency, Outbox)](../Answers/03%20-%20Senior%20HLD%20Systems/SS02%20-%20Design%20a%20Payment%20System%20and%20Double-Entry%20Ledger%20%28Idempotency%2C%20Outbox%29.md)
+9. [SL01 - SOLID Principles in TypeScript and Node.js (with Examples)](../Answers/04%20-%20LLD%20and%20Architecture%20Patterns/SL01%20-%20SOLID%20Principles%20in%20TypeScript%20and%20Node.js%20%28with%20Examples%29.md)
