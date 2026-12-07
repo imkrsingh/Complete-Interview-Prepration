@@ -1,0 +1,11 @@
+# 🔴 HIGH Priority — Must Prepare (TypeScript)
+
+1. [TF02 - Basic Types, any vs unknown vs never vs void](../Answers/01%20-%20TypeScript%20Fundamentals/TF02%20-%20Basic%20Types%2C%20any%20vs%20unknown%20vs%20never%20vs%20void.md)
+2. [TF03 - type vs interface (When to Use Which)](../Answers/01%20-%20TypeScript%20Fundamentals/TF03%20-%20type%20vs%20interface%20%28When%20to%20Use%20Which%29.md)
+3. [TG01 - Type Narrowing and Type Guards (typeof, instanceof, in, is)](../Answers/02%20-%20Functions%2C%20Narrowing%20and%20Generics/TG01%20-%20Type%20Narrowing%20and%20Type%20Guards%20%28typeof%2C%20instanceof%2C%20in%2C%20is%29.md)
+4. [TG02 - Discriminated Unions (Tagged Unions) in TypeScript](../Answers/02%20-%20Functions%2C%20Narrowing%20and%20Generics/TG02%20-%20Discriminated%20Unions%20%28Tagged%20Unions%29%20in%20TypeScript.md)
+5. [TG03 - What are Generics and Generic Constraints (extends)](../Answers/02%20-%20Functions%2C%20Narrowing%20and%20Generics/TG03%20-%20What%20are%20Generics%20and%20Generic%20Constraints%20%28extends%29.md)
+6. [TA01 - Built-in Utility Types (Partial, Required, Pick, Omit, Record)](../Answers/03%20-%20Advanced%20Types%20and%20Utilities/TA01%20-%20Built-in%20Utility%20Types%20%28Partial%2C%20Required%2C%20Pick%2C%20Omit%2C%20Record%29.md)
+7. [TP02 - Typing Express.js (Request, Response, Middleware, Error Handler)](../Answers/04%20-%20TypeScript%20in%20React%2C%20Node.js%20and%20Production/TP02%20-%20Typing%20Express.js%20%28Request%2C%20Response%2C%20Middleware%2C%20Error%20Handler%29.md)
+8. [TP03 - Typing React Components (Props, Events, useState, useRef, Children)](../Answers/04%20-%20TypeScript%20in%20React%2C%20Node.js%20and%20Production/TP03%20-%20Typing%20React%20Components%20%28Props%2C%20Events%2C%20useState%2C%20useRef%2C%20Children%29.md)
+9. [TP04 - Runtime Validation with Zod and z.infer (TypeScript + API Safety)](../Answers/04%20-%20TypeScript%20in%20React%2C%20Node.js%20and%20Production/TP04%20-%20Runtime%20Validation%20with%20Zod%20and%20z.infer%20%28TypeScript%20%2B%20API%20Safety%29.md)

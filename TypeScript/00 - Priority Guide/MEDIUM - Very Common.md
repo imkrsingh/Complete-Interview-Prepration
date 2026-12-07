@@ -1,0 +1,11 @@
+# 🟡 MEDIUM Priority — Very Common (TypeScript)
+
+1. [TF01 - What is TypeScript and How Does It Differ from JavaScript](../Answers/01%20-%20TypeScript%20Fundamentals/TF01%20-%20What%20is%20TypeScript%20and%20How%20Does%20It%20Differ%20from%20JavaScript.md)
+2. [TF04 - Union, Intersection and Literal Types](../Answers/01%20-%20TypeScript%20Fundamentals/TF04%20-%20Union%2C%20Intersection%20and%20Literal%20Types.md)
+3. [TF05 - Enums vs const Objects (as const)](../Answers/01%20-%20TypeScript%20Fundamentals/TF05%20-%20Enums%20vs%20const%20Objects%20%28as%20const%29.md)
+4. [TF06 - Type Inference, Type Assertions (as) and satisfies Operator](../Answers/01%20-%20TypeScript%20Fundamentals/TF06%20-%20Type%20Inference%2C%20Type%20Assertions%20%28as%29%20and%20satisfies%20Operator.md)
+5. [TG05 - keyof, typeof and Indexed Access Types](../Answers/02%20-%20Functions%2C%20Narrowing%20and%20Generics/TG05%20-%20keyof%2C%20typeof%20and%20Indexed%20Access%20Types.md)
+6. [TA02 - ReturnType, Parameters, Awaited, Exclude and Extract](../Answers/03%20-%20Advanced%20Types%20and%20Utilities/TA02%20-%20ReturnType%2C%20Parameters%2C%20Awaited%2C%20Exclude%20and%20Extract.md)
+7. [TA06 - Declaration Files (.d.ts), declare and Module Augmentation](../Answers/03%20-%20Advanced%20Types%20and%20Utilities/TA06%20-%20Declaration%20Files%20%28.d.ts%29%2C%20declare%20and%20Module%20Augmentation.md)
+8. [TP01 - tsconfig.json Important Options (strict, target, moduleResolution)](../Answers/04%20-%20TypeScript%20in%20React%2C%20Node.js%20and%20Production/TP01%20-%20tsconfig.json%20Important%20Options%20%28strict%2C%20target%2C%20moduleResolution%29.md)
+9. [TP05 - Common TypeScript Errors and Tricky Interview Questions](../Answers/04%20-%20TypeScript%20in%20React%2C%20Node.js%20and%20Production/TP05%20-%20Common%20TypeScript%20Errors%20and%20Tricky%20Interview%20Questions.md)

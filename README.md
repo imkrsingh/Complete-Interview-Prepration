@@ -1,7 +1,7 @@
 # Complete Interview Preparation — Master Roadmap
 
 > **Target Role:** Backend / MERN / Full-Stack Developer (**0 – 5 Years Experience**)  
-> **Total Content:** **578 Q&A Files** across **10 Modules** (every answer includes Simple Interview Answer, Key Points, Examples, and Hindi Summary).
+> **Total Content:** **602 Q&A Files** across **11 Modules** (every answer includes Simple Interview Answer, Key Points, Examples, and Hindi Summary).
 
 ---
 
@@ -25,6 +25,7 @@ Open [SEARCH-INDEX.md](./SEARCH-INDEX.md) on GitHub and press `Ctrl + F` (or `Cm
 | 8 | **AWS (Cloud & Deployment)** | 24 | [AWS-Interview-Questions.md](./AWS/AWS-Interview-Questions.md) | [Priority Guide](./AWS/00%20-%20Priority%20Guide/README.md) |
 | 9 | **Azure (Cloud & Deployment)** | 24 | [Azure-Interview-Questions.md](./Azure/Azure-Interview-Questions.md) | [Priority Guide](./Azure/00%20-%20Priority%20Guide/README.md) |
 | 10 | **AI & GenAI (LLMs, RAG, Agents)** | 42 | [AI-Interview-Questions.md](./AI/AI-Interview-Questions.md) | [Priority Guide](./AI/00%20-%20Priority%20Guide/README.md) |
+| 11 | **TypeScript (Full-Stack)** | 24 | [TypeScript-Interview-Questions.md](./TypeScript/TypeScript-Interview-Questions.md) | [Priority Guide](./TypeScript/00%20-%20Priority%20Guide/README.md) |
 
 ---
 
@@ -43,7 +44,7 @@ flowchart LR
   - [Core JavaScript](./Node/Answers/18%20-%20Core%20JavaScript) (Closures, `this`, Prototypes, Event Loop)
   - [Output and Coding Practice](./Node/Answers/19%20-%20Output%20and%20Coding%20Practice)
   - [JavaScript Logic & Coding Problems](./FullStack-Scenario-Logic/Answers/05%20-%20JavaScript%20Logic%20and%20Coding%20Problems)
-- **TypeScript Basics:** [TypeScript Basics](./Node/Answers/21%20-%20TypeScript%20Basics)
+- **TypeScript:** [TypeScript-Interview-Questions.md](./TypeScript/TypeScript-Interview-Questions.md) (Fundamentals & Narrowing → Generics & Utility Types → Express, React & Zod)
 - **Git & GitHub:** [Git-GitHub Index](./Git-GitHub/Git-GitHub-Interview-Questions.md) (Fundamentals → Branching/Rebasing → Undoing Changes → PR Workflows)
 
 ### Phase 2: Backend Core — Node.js & Express.js (Days 6–14)
@@ -95,7 +96,7 @@ flowchart LR
 
 ### 🔥 7-Day Crash Revision (Interview Next Week)
 Har module ke sirf **`HIGH - Must Prepare.md`** + **Full-Stack Scenarios** cover karein:
-- **Day 1–2:** Node & Express High-Priority + Core JS + Output Questions
+- **Day 1–2:** Node & Express High-Priority + Core JS + Output Questions + [TypeScript HIGH](./TypeScript/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
 - **Day 3:** [SQL HIGH](./SQL/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
 - **Day 4:** [MongoDB HIGH](./MongoDB/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
 - **Day 5:** [Redis HIGH](./Redis/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Docker HIGH](./Docker/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Git HIGH](./Git-GitHub/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [AWS HIGH](./AWS/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Azure HIGH](./Azure/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
