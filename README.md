@@ -1,7 +1,7 @@
 # Complete Interview Preparation — Master Roadmap
 
 > **Target Role:** Backend / MERN / Full-Stack Developer (**0 – 5 Years Experience**)  
-> **Total Content:** **536 Q&A Files** across **9 Modules** (every answer includes Simple Interview Answer, Key Points, Examples, and Hindi Summary).
+> **Total Content:** **578 Q&A Files** across **10 Modules** (every answer includes Simple Interview Answer, Key Points, Examples, and Hindi Summary).
 
 ---
 
@@ -15,7 +15,7 @@ Open [SEARCH-INDEX.md](./SEARCH-INDEX.md) on GitHub and press `Ctrl + F` (or `Cm
 
 | # | Module | Q&As | Question Index | Priority Guide |
 | :-: | :--- | :-: | :--- | :--- |
-| 1 | **Node.js & Express.js** | 207 | [Node + Express Questions](./Node/Node.js%20+%20Express.js%20Interview%20Questions.md) · [Node Advance](./Node/Node-Advance-interview.md) | [Priority Guide](./Node/Answers/00%20-%20Priority%20Guide/README.md) |
+| 1 | **Node.js & Express.js** | 207 | [Node + Express Questions](./Node/Node.js%20+%20Express.js%20Interview%20Questions.md) · [Node Advance](./Node/Node-Advance-interview.md) | [Priority Guide](./Node/00%20-%20Priority%20Guide/README.md) |
 | 2 | **SQL (PostgreSQL)** | 95 | [SQL-Interview-Questions.md](./SQL/SQL-Interview-Questions.md) | [Priority Guide](./SQL/00%20-%20Priority%20Guide/README.md) |
 | 3 | **MongoDB & Mongoose** | 70 | [MongoDB-Interview-Questions.md](./MongoDB/MongoDB-Interview-Questions.md) | [Priority Guide](./MongoDB/00%20-%20Priority%20Guide/README.md) |
 | 4 | **Full-Stack Scenarios & Logic** | 40 | [Scenario-Logic-Interview-Questions.md](./FullStack-Scenario-Logic/Scenario-Logic-Interview-Questions.md) | [Priority Guide](./FullStack-Scenario-Logic/00%20-%20Priority%20Guide/README.md) |
@@ -24,6 +24,7 @@ Open [SEARCH-INDEX.md](./SEARCH-INDEX.md) on GitHub and press `Ctrl + F` (or `Cm
 | 7 | **Redis & BullMQ** | 28 | [Redis-Interview-Questions.md](./Redis/Redis-Interview-Questions.md) | [Priority Guide](./Redis/00%20-%20Priority%20Guide/README.md) |
 | 8 | **AWS (Cloud & Deployment)** | 24 | [AWS-Interview-Questions.md](./AWS/AWS-Interview-Questions.md) | [Priority Guide](./AWS/00%20-%20Priority%20Guide/README.md) |
 | 9 | **Azure (Cloud & Deployment)** | 24 | [Azure-Interview-Questions.md](./Azure/Azure-Interview-Questions.md) | [Priority Guide](./Azure/00%20-%20Priority%20Guide/README.md) |
+| 10 | **AI & GenAI (LLMs, RAG, Agents)** | 42 | [AI-Interview-Questions.md](./AI/AI-Interview-Questions.md) | [Priority Guide](./AI/00%20-%20Priority%20Guide/README.md) |
 
 ---
 
@@ -74,6 +75,7 @@ flowchart LR
 - **Docker:** [Docker-Interview-Questions.md](./Docker/Docker-Interview-Questions.md) (Images/Layers → Multi-Stage Node.js Builds → Compose → Non-root & Debugging)
 - **AWS:** [AWS-Interview-Questions.md](./AWS/AWS-Interview-Questions.md) (IAM & VPC → S3, EC2, ALB & RDS → SQS/SNS, Secrets & CI/CD → Production Debugging)
 - **Azure:** [Azure-Interview-Questions.md](./Azure/Azure-Interview-Questions.md) (Entra ID & VNet → Blob, App Service, SQL & Cosmos DB → Service Bus, Key Vault & CI/CD → Slots & Debugging)
+- **AI & GenAI:** [AI-Interview-Questions.md](./AI/AI-Interview-Questions.md) (LLMs, Streaming & Tool Calling → LangChain.js & Vector DBs → Advanced RAG → LangGraph & MCP Agents → Production AI)
 - **Architecture, Performance & Production:**
   - [Microservices Architecture](./Node/Answers/14%20-%20Microservices%20Architecture)
   - [Performance & Scalability](./Node/Answers/15%20-%20Performance%20and%20Scalability)
@@ -97,7 +99,7 @@ Har module ke sirf **`HIGH - Must Prepare.md`** + **Full-Stack Scenarios** cover
 - **Day 3:** [SQL HIGH](./SQL/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
 - **Day 4:** [MongoDB HIGH](./MongoDB/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
 - **Day 5:** [Redis HIGH](./Redis/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Docker HIGH](./Docker/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Git HIGH](./Git-GitHub/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [AWS HIGH](./AWS/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Azure HIGH](./Azure/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
-- **Day 6–7:** [FullStack-Scenario-Logic HIGH](./FullStack-Scenario-Logic/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + Project-Based Questions
+- **Day 6–7:** [FullStack-Scenario-Logic HIGH](./FullStack-Scenario-Logic/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [AI HIGH](./AI/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + Project-Based Questions
 
 ---
 
