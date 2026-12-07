@@ -1,0 +1,13 @@
+# 🟡 MEDIUM Priority — Very Common (English Communication)
+
+1. [EC02 - Removing Filler Words (Umm, Like, Basically) and Speaking at the Right Pace](../Answers/01%20-%20Speaking%20Fluency%2C%20Confidence%20and%20Daily%20Practice/EC02%20-%20Removing%20Filler%20Words%20%28Umm%2C%20Like%2C%20Basically%29%20and%20Speaking%20at%20the%20Right%20Pace.md)
+2. [EC03 - 15-Minute Daily Routine to Improve Tech Interview English](../Answers/01%20-%20Speaking%20Fluency%2C%20Confidence%20and%20Daily%20Practice/EC03%20-%2015-Minute%20Daily%20Routine%20to%20Improve%20Tech%20Interview%20English.md)
+3. [EC04 - Common Grammar Mistakes Indian Developers Make in Interviews](../Answers/01%20-%20Speaking%20Fluency%2C%20Confidence%20and%20Daily%20Practice/EC04%20-%20Common%20Grammar%20Mistakes%20Indian%20Developers%20Make%20in%20Interviews.md)
+4. [ET03 - How to Explain Your Architecture and System Design Clearly](../Answers/02%20-%20Structuring%20Technical%20Answers/ET03%20-%20How%20to%20Explain%20Your%20Architecture%20and%20System%20Design%20Clearly.md)
+5. [ET05 - Power Phrases for Trade-offs, Debugging and Clarifying Questions](../Answers/02%20-%20Structuring%20Technical%20Answers/ET05%20-%20Power%20Phrases%20for%20Trade-offs%2C%20Debugging%20and%20Clarifying%20Questions.md)
+6. [EH04 - Why Should We Hire You and Why Are You Leaving Your Current Job](../Answers/03%20-%20HR%2C%20Behavioral%20and%20Project%20Storytelling/EH04%20-%20Why%20Should%20We%20Hire%20You%20and%20Why%20Are%20You%20Leaving%20Your%20Current%20Job.md)
+7. [EP03 - Smart Questions to Ask the Interviewer at the End](../Answers/04%20-%20High-Impact%20Templates%20and%20Smart%20Questions/EP03%20-%20Smart%20Questions%20to%20Ask%20the%20Interviewer%20at%20the%20End.md)
+8. [ES01 - Active Listening Skills and Understanding Different Accents (US-UK)](../Answers/05%20-%20Listening%2C%20Reading%2C%20Writing%20and%20Pronunciation/ES01%20-%20Active%20Listening%20Skills%20and%20Understanding%20Different%20Accents%20%28US-UK%29.md)
+9. [ES02 - Reading Comprehension (Docs, Problem Statements and Reading Aloud)](../Answers/05%20-%20Listening%2C%20Reading%2C%20Writing%20and%20Pronunciation/ES02%20-%20Reading%20Comprehension%20%28Docs%2C%20Problem%20Statements%20and%20Reading%20Aloud%29.md)
+10. [ES03 - Workplace Writing (Slack Updates, PR Comments and Tech Emails)](../Answers/05%20-%20Listening%2C%20Reading%2C%20Writing%20and%20Pronunciation/ES03%20-%20Workplace%20Writing%20%28Slack%20Updates%2C%20PR%20Comments%20and%20Tech%20Emails%29.md)
+11. [ES04 - Tech Vocabulary and Commonly Mispronounced Words](../Answers/05%20-%20Listening%2C%20Reading%2C%20Writing%20and%20Pronunciation/ES04%20-%20Tech%20Vocabulary%20and%20Commonly%20Mispronounced%20Words.md)

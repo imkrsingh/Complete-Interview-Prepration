@@ -1,4 +1,4 @@
-﻿# 🔍 Complete Search Index (All 671 Q&As by Module & Category)
+﻿# 🔍 Complete Search Index (All 695 Q&As by Module & Category)
 
 > **GitHub Tip:** Press `Ctrl + F` (or `Cmd + F`) on this page, OR click GitHub's **Outline (☰)** icon at the top-left of this file to jump to any **Module** or **Category**.
 
@@ -894,4 +894,40 @@
 - [GH04 - Branch Protection Rules and CI Checks on GitHub](./Git-GitHub/Answers/04%20-%20GitHub%2C%20PRs%20and%20Workflows/GH04%20-%20Branch%20Protection%20Rules%20and%20CI%20Checks%20on%20GitHub.md)
 - [GH05 - What are GitHub Actions (Basic Node.js CI Workflow)](./Git-GitHub/Answers/04%20-%20GitHub%2C%20PRs%20and%20Workflows/GH05%20-%20What%20are%20GitHub%20Actions%20%28Basic%20Node.js%20CI%20Workflow%29.md)
 - [GH06 - Git Common Interview Scenarios and Cheat Sheet](./Git-GitHub/Answers/04%20-%20GitHub%2C%20PRs%20and%20Workflows/GH06%20-%20Git%20Common%20Interview%20Scenarios%20and%20Cheat%20Sheet.md)
+
+## English-Communication (24 Q&As)
+
+### 01 - Speaking Fluency, Confidence and Daily Practice (5)
+- [EC01 - How to Speak English Confidently Without Translating in Your Head](./English-Communication/Answers/01%20-%20Speaking%20Fluency%2C%20Confidence%20and%20Daily%20Practice/EC01%20-%20How%20to%20Speak%20English%20Confidently%20Without%20Translating%20in%20Your%20Head.md)
+- [EC02 - Removing Filler Words (Umm, Like, Basically) and Speaking at the Right Pace](./English-Communication/Answers/01%20-%20Speaking%20Fluency%2C%20Confidence%20and%20Daily%20Practice/EC02%20-%20Removing%20Filler%20Words%20%28Umm%2C%20Like%2C%20Basically%29%20and%20Speaking%20at%20the%20Right%20Pace.md)
+- [EC03 - 15-Minute Daily Routine to Improve Tech Interview English](./English-Communication/Answers/01%20-%20Speaking%20Fluency%2C%20Confidence%20and%20Daily%20Practice/EC03%20-%2015-Minute%20Daily%20Routine%20to%20Improve%20Tech%20Interview%20English.md)
+- [EC04 - Common Grammar Mistakes Indian Developers Make in Interviews](./English-Communication/Answers/01%20-%20Speaking%20Fluency%2C%20Confidence%20and%20Daily%20Practice/EC04%20-%20Common%20Grammar%20Mistakes%20Indian%20Developers%20Make%20in%20Interviews.md)
+- [EC05 - Body Language, Camera Presence and Voice Tone on Zoom or Google Meet](./English-Communication/Answers/01%20-%20Speaking%20Fluency%2C%20Confidence%20and%20Daily%20Practice/EC05%20-%20Body%20Language%2C%20Camera%20Presence%20and%20Voice%20Tone%20on%20Zoom%20or%20Google%20Meet.md)
+
+### 02 - Structuring Technical Answers (5)
+- [ET01 - How to Answer Any Technical Question Using the 3-Step Rule (What-Why-Example)](./English-Communication/Answers/02%20-%20Structuring%20Technical%20Answers/ET01%20-%20How%20to%20Answer%20Any%20Technical%20Question%20Using%20the%203-Step%20Rule%20%28What-Why-Example%29.md)
+- [ET02 - Thinking Out Loud During DSA and Live Coding Interviews](./English-Communication/Answers/02%20-%20Structuring%20Technical%20Answers/ET02%20-%20Thinking%20Out%20Loud%20During%20DSA%20and%20Live%20Coding%20Interviews.md)
+- [ET03 - How to Explain Your Architecture and System Design Clearly](./English-Communication/Answers/02%20-%20Structuring%20Technical%20Answers/ET03%20-%20How%20to%20Explain%20Your%20Architecture%20and%20System%20Design%20Clearly.md)
+- [ET04 - What to Say When You Forget or Do Not Know the Answer (Graceful Recovery)](./English-Communication/Answers/02%20-%20Structuring%20Technical%20Answers/ET04%20-%20What%20to%20Say%20When%20You%20Forget%20or%20Do%20Not%20Know%20the%20Answer%20%28Graceful%20Recovery%29.md)
+- [ET05 - Power Phrases for Trade-offs, Debugging and Clarifying Questions](./English-Communication/Answers/02%20-%20Structuring%20Technical%20Answers/ET05%20-%20Power%20Phrases%20for%20Trade-offs%2C%20Debugging%20and%20Clarifying%20Questions.md)
+
+### 03 - HR, Behavioral and Project Storytelling (5)
+- [EH01 - Tell Me About Yourself (60-Second Script Template for Developers)](./English-Communication/Answers/03%20-%20HR%2C%20Behavioral%20and%20Project%20Storytelling/EH01%20-%20Tell%20Me%20About%20Yourself%20%2860-Second%20Script%20Template%20for%20Developers%29.md)
+- [EH02 - How to Explain Your Current or Best Project in 2 Minutes](./English-Communication/Answers/03%20-%20HR%2C%20Behavioral%20and%20Project%20Storytelling/EH02%20-%20How%20to%20Explain%20Your%20Current%20or%20Best%20Project%20in%202%20Minutes.md)
+- [EH03 - STAR Method for Behavioral Questions (Conflict, Failure, Tight Deadline)](./English-Communication/Answers/03%20-%20HR%2C%20Behavioral%20and%20Project%20Storytelling/EH03%20-%20STAR%20Method%20for%20Behavioral%20Questions%20%28Conflict%2C%20Failure%2C%20Tight%20Deadline%29.md)
+- [EH04 - Why Should We Hire You and Why Are You Leaving Your Current Job](./English-Communication/Answers/03%20-%20HR%2C%20Behavioral%20and%20Project%20Storytelling/EH04%20-%20Why%20Should%20We%20Hire%20You%20and%20Why%20Are%20You%20Leaving%20Your%20Current%20Job.md)
+- [EH05 - Salary Negotiation and Notice Period Scripts (Polite and Firm)](./English-Communication/Answers/03%20-%20HR%2C%20Behavioral%20and%20Project%20Storytelling/EH05%20-%20Salary%20Negotiation%20and%20Notice%20Period%20Scripts%20%28Polite%20and%20Firm%29.md)
+
+### 04 - High-Impact Templates and Smart Questions (5)
+- [EP01 - 25 Ready-to-Use Professional Phrases for Tech Interviews](./English-Communication/Answers/04%20-%20High-Impact%20Templates%20and%20Smart%20Questions/EP01%20-%2025%20Ready-to-Use%20Professional%20Phrases%20for%20Tech%20Interviews.md)
+- [EP02 - How to Handle Fast-Speaking or Difficult Interviewers (Asking to Repeat)](./English-Communication/Answers/04%20-%20High-Impact%20Templates%20and%20Smart%20Questions/EP02%20-%20How%20to%20Handle%20Fast-Speaking%20or%20Difficult%20Interviewers%20%28Asking%20to%20Repeat%29.md)
+- [EP03 - Smart Questions to Ask the Interviewer at the End](./English-Communication/Answers/04%20-%20High-Impact%20Templates%20and%20Smart%20Questions/EP03%20-%20Smart%20Questions%20to%20Ask%20the%20Interviewer%20at%20the%20End.md)
+- [EP04 - Cold Outreach, LinkedIn DMs and Follow-Up Email Templates](./English-Communication/Answers/04%20-%20High-Impact%20Templates%20and%20Smart%20Questions/EP04%20-%20Cold%20Outreach%2C%20LinkedIn%20DMs%20and%20Follow-Up%20Email%20Templates.md)
+- [EP05 - Final 24-Hour Interview Communication Checklist](./English-Communication/Answers/04%20-%20High-Impact%20Templates%20and%20Smart%20Questions/EP05%20-%20Final%2024-Hour%20Interview%20Communication%20Checklist.md)
+
+### 05 - Listening, Reading, Writing and Pronunciation (4)
+- [ES01 - Active Listening Skills and Understanding Different Accents (US-UK)](./English-Communication/Answers/05%20-%20Listening%2C%20Reading%2C%20Writing%20and%20Pronunciation/ES01%20-%20Active%20Listening%20Skills%20and%20Understanding%20Different%20Accents%20%28US-UK%29.md)
+- [ES02 - Reading Comprehension (Docs, Problem Statements and Reading Aloud)](./English-Communication/Answers/05%20-%20Listening%2C%20Reading%2C%20Writing%20and%20Pronunciation/ES02%20-%20Reading%20Comprehension%20%28Docs%2C%20Problem%20Statements%20and%20Reading%20Aloud%29.md)
+- [ES03 - Workplace Writing (Slack Updates, PR Comments and Tech Emails)](./English-Communication/Answers/05%20-%20Listening%2C%20Reading%2C%20Writing%20and%20Pronunciation/ES03%20-%20Workplace%20Writing%20%28Slack%20Updates%2C%20PR%20Comments%20and%20Tech%20Emails%29.md)
+- [ES04 - Tech Vocabulary and Commonly Mispronounced Words](./English-Communication/Answers/05%20-%20Listening%2C%20Reading%2C%20Writing%20and%20Pronunciation/ES04%20-%20Tech%20Vocabulary%20and%20Commonly%20Mispronounced%20Words.md)
 

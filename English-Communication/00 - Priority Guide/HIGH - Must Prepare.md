@@ -1,0 +1,10 @@
+# 🔴 HIGH Priority — Must Prepare (English Communication)
+
+1. [EC01 - How to Speak English Confidently Without Translating in Your Head](../Answers/01%20-%20Speaking%20Fluency%2C%20Confidence%20and%20Daily%20Practice/EC01%20-%20How%20to%20Speak%20English%20Confidently%20Without%20Translating%20in%20Your%20Head.md)
+2. [ET01 - How to Answer Any Technical Question Using the 3-Step Rule (What-Why-Example)](../Answers/02%20-%20Structuring%20Technical%20Answers/ET01%20-%20How%20to%20Answer%20Any%20Technical%20Question%20Using%20the%203-Step%20Rule%20%28What-Why-Example%29.md)
+3. [ET02 - Thinking Out Loud During DSA and Live Coding Interviews](../Answers/02%20-%20Structuring%20Technical%20Answers/ET02%20-%20Thinking%20Out%20Loud%20During%20DSA%20and%20Live%20Coding%20Interviews.md)
+4. [ET04 - What to Say When You Forget or Do Not Know the Answer (Graceful Recovery)](../Answers/02%20-%20Structuring%20Technical%20Answers/ET04%20-%20What%20to%20Say%20When%20You%20Forget%20or%20Do%20Not%20Know%20the%20Answer%20%28Graceful%20Recovery%29.md)
+5. [EH01 - Tell Me About Yourself (60-Second Script Template for Developers)](../Answers/03%20-%20HR%2C%20Behavioral%20and%20Project%20Storytelling/EH01%20-%20Tell%20Me%20About%20Yourself%20%2860-Second%20Script%20Template%20for%20Developers%29.md)
+6. [EH02 - How to Explain Your Current or Best Project in 2 Minutes](../Answers/03%20-%20HR%2C%20Behavioral%20and%20Project%20Storytelling/EH02%20-%20How%20to%20Explain%20Your%20Current%20or%20Best%20Project%20in%202%20Minutes.md)
+7. [EH03 - STAR Method for Behavioral Questions (Conflict, Failure, Tight Deadline)](../Answers/03%20-%20HR%2C%20Behavioral%20and%20Project%20Storytelling/EH03%20-%20STAR%20Method%20for%20Behavioral%20Questions%20%28Conflict%2C%20Failure%2C%20Tight%20Deadline%29.md)
+8. [EP01 - 25 Ready-to-Use Professional Phrases for Tech Interviews](../Answers/04%20-%20High-Impact%20Templates%20and%20Smart%20Questions/EP01%20-%2025%20Ready-to-Use%20Professional%20Phrases%20for%20Tech%20Interviews.md)

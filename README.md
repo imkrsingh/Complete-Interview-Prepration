@@ -1,7 +1,7 @@
 # Complete Interview Preparation — Master Roadmap
 
 > **Target Role:** Backend / MERN / Full-Stack Developer (**0 – 5 Years Experience**)  
-> **Total Content:** **671 Q&A Files** across **13 Modules** (every answer includes Simple Interview Answer, Key Points, Examples, and Hindi Summary).
+> **Total Content:** **695 Q&A Files** across **14 Modules** (every answer includes Simple Interview Answer, Key Points, Examples, and Hindi Summary).
 
 ---
 
@@ -28,6 +28,7 @@ Open [SEARCH-INDEX.md](./SEARCH-INDEX.md) on GitHub and press `Ctrl + F` (or `Cm
 | 11 | **TypeScript (Full-Stack)** | 24 | [TypeScript-Interview-Questions.md](./TypeScript/TypeScript-Interview-Questions.md) | [Priority Guide](./TypeScript/00%20-%20Priority%20Guide/README.md) |
 | 12 | **System Design (HLD + LLD)** | 24 | [System-Design-Interview-Questions.md](./System-Design/System-Design-Interview-Questions.md) | [Priority Guide](./System-Design/00%20-%20Priority%20Guide/README.md) |
 | 13 | **DSA (All Patterns in JS/TS)** | 45 | [DSA-Interview-Questions.md](./DSA/DSA-Interview-Questions.md) | [Priority Guide](./DSA/00%20-%20Priority%20Guide/README.md) |
+| 14 | **English Communication & HR** | 24 | [English-Communication-Interview-Questions.md](./English-Communication/English-Communication-Interview-Questions.md) | [Priority Guide](./English-Communication/00%20-%20Priority%20Guide/README.md) |
 
 ---
 
@@ -92,7 +93,7 @@ flowchart LR
   - Frontend & Full-Stack (JWT Storage, S3 Presigned URLs)
   - Git, Docker & DevOps Incidents
 - **System Design (HLD & LLD):** [System-Design-Interview-Questions.md](./System-Design/System-Design-Interview-Questions.md) (Building Blocks → URL Shortener, WhatsApp, Netflix → Flash Sale, Payment Ledger, Uber → SOLID & LLD)
-- **Project Walkthrough Prep:** [Project-Based Interview Questions](./Node/Answers/17%20-%20Project-Based%20Interview%20Questions)
+- **Project Walkthrough & English Communication:** [Project-Based Interview Questions](./Node/Answers/17%20-%20Project-Based%20Interview%20Questions) · [English Communication & HR](./English-Communication/English-Communication-Interview-Questions.md) (Fluency, Think Out Loud, 60s Intro, STAR & Salary Scripts)
 
 ---
 
@@ -104,7 +105,7 @@ Har module ke sirf **`HIGH - Must Prepare.md`** + **Full-Stack Scenarios** cover
 - **Day 3:** [SQL HIGH](./SQL/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
 - **Day 4:** [MongoDB HIGH](./MongoDB/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
 - **Day 5:** [Redis HIGH](./Redis/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Docker HIGH](./Docker/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Git HIGH](./Git-GitHub/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [AWS HIGH](./AWS/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Azure HIGH](./Azure/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
-- **Day 6–7:** [FullStack-Scenario-Logic HIGH](./FullStack-Scenario-Logic/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [AI HIGH](./AI/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [System Design HIGH](./System-Design/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [DSA HIGH](./DSA/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + Project-Based Questions
+- **Day 6–7:** [FullStack-Scenario-Logic HIGH](./FullStack-Scenario-Logic/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [AI HIGH](./AI/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [System Design HIGH](./System-Design/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [DSA HIGH](./DSA/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [English Communication HIGH](./English-Communication/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + Project-Based Questions
 
 ---
 
