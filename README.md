@@ -7,8 +7,7 @@
 
 ## 🔍 Search Any Topic Instantly
 
-1. **Directly on GitHub.com:** Open [SEARCH-INDEX.md](./SEARCH-INDEX.md) and press `Ctrl + F` (or `Cmd + F`) — type any keyword (`bullmq`, `cluster`, `mvcc`, `presigned`, `502`) to jump straight to the answer.
-2. **Live Search Website (GitHub Pages):** Enable **Settings → Pages → Deploy from `main` (`/ root`)** on GitHub, and [index.html](./index.html) turns into an instant live search bar with module filters and a built-in reader!
+Open [SEARCH-INDEX.md](./SEARCH-INDEX.md) on GitHub and press `Ctrl + F` (or `Cmd + F`) — type any keyword (`bullmq`, `cluster`, `mvcc`, `presigned`, `502`) to jump straight to the answer, or use the **Outline (☰)** icon to jump to any Module/Category. *(Tip: Press `t` anywhere in the GitHub repo to search files directly.)*
 
 ---
 

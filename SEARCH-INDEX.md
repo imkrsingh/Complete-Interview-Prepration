@@ -1,7 +1,6 @@
 ﻿# 🔍 Complete Search Index (All 536 Q&As by Module & Category)
 
 > **GitHub Tip:** Press `Ctrl + F` (or `Cmd + F`) on this page, OR click GitHub's **Outline (☰)** icon at the top-left of this file to jump to any **Module** or **Category**.
-> Want a live search bar + category dropdown? Enable **GitHub Pages** to use [index.html](./index.html)!
 
 ## Node (207 Q&As)
 
