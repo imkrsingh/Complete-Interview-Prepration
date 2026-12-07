@@ -1,0 +1,57 @@
+# 🟢 LOW Priority — Good to Know (Bonus / Rare / Situational)
+
+Ye topics kam pooche jaate hain ya sirf specific situations (legacy code, deep internals, ya senior architecture) mein aate hain. Time bache to dekh lena.
+
+## Node.js & Express.js Basics
+- [Q06 - What is the node_modules folder](../Answers/01%20-%20Node.js%20Fundamentals/Q06%20-%20What%20is%20the%20node_modules%20folder.md)
+- [Q10 - What is the Node.js REPL](../Answers/01%20-%20Node.js%20Fundamentals/Q10%20-%20What%20is%20the%20Node.js%20REPL.md)
+- [Q17 - Difference between require() and request](../Answers/02%20-%20Express.js%20Fundamentals/Q17%20-%20Difference%20between%20require%28%29%20and%20request.md)
+- [Q21 - What is express.static()](../Answers/02%20-%20Express.js%20Fundamentals/Q21%20-%20What%20is%20express.static%28%29.md)
+- [Q23 - How do you handle HTTP methods in Express.js](../Answers/02%20-%20Express.js%20Fundamentals/Q23%20-%20How%20do%20you%20handle%20HTTP%20methods%20in%20Express.js.md)
+- [Q24 - What is the app.listen() function](../Answers/02%20-%20Express.js%20Fundamentals/Q24%20-%20What%20is%20the%20app.listen%28%29%20function.md)
+- [Q31 - Why do we use WebSocket](../Answers/03%20-%20REST%20API%20%26%20HTTP/Q31%20-%20Why%20do%20we%20use%20WebSocket.md)
+- [Q43 - What are the different types of Models](../Answers/06%20-%20MongoDB%20%26%20Database/Q43%20-%20What%20are%20the%20different%20types%20of%20Models.md)
+- [Q48 - What is body-parser in Node.js](../Answers/08%20-%20File%20Upload%20%26%20Body%20Parsing/Q48%20-%20What%20is%20body-parser%20in%20Node.js.md)
+
+## Advanced Node.js, Express & Security
+- [A13 - What is Promise.any()](../Answers/10%20-%20Node.js%20Advanced%20Concepts/A13%20-%20What%20is%20Promise.any%28%29.md)
+- [A22 - How does Garbage Collection work](../Answers/10%20-%20Node.js%20Advanced%20Concepts/A22%20-%20How%20does%20Garbage%20Collection%20work.md)
+- [A23 - Difference between spawn(), exec() and fork()](../Answers/10%20-%20Node.js%20Advanced%20Concepts/A23%20-%20Difference%20between%20spawn%28%29%2C%20exec%28%29%20and%20fork%28%29.md)
+- [A24 - What is REPL in Node.js](../Answers/10%20-%20Node.js%20Advanced%20Concepts/A24%20-%20What%20is%20REPL%20in%20Node.js.md)
+- [E09 - How do you implement API versioning](../Answers/11%20-%20Express.js%20Advanced%20Concepts/E09%20-%20How%20do%20you%20implement%20API%20versioning.md)
+- [E10 - How do you handle large request payloads](../Answers/11%20-%20Express.js%20Advanced%20Concepts/E10%20-%20How%20do%20you%20handle%20large%20request%20payloads.md)
+- [E11 - How do you prevent duplicate API requests or duplicate records](../Answers/11%20-%20Express.js%20Advanced%20Concepts/E11%20-%20How%20do%20you%20prevent%20duplicate%20API%20requests%20or%20duplicate%20records.md)
+- [E13 - How do you handle file upload validation](../Answers/11%20-%20Express.js%20Advanced%20Concepts/E13%20-%20How%20do%20you%20handle%20file%20upload%20validation.md)
+- [S14 - How do you prevent brute-force attacks](../Answers/12%20-%20Authentication%20and%20Security/S14%20-%20How%20do%20you%20prevent%20brute-force%20attacks.md)
+- [S15 - How do you validate and sanitize user input](../Answers/12%20-%20Authentication%20and%20Security/S15%20-%20How%20do%20you%20validate%20and%20sanitize%20user%20input.md)
+
+## MongoDB, Microservices, Performance & Testing
+- [M12 - What is Replica Set](../Answers/13%20-%20MongoDB%20and%20Mongoose/M12%20-%20What%20is%20Replica%20Set.md)
+- [M13 - What is Sharding](../Answers/13%20-%20MongoDB%20and%20Mongoose/M13%20-%20What%20is%20Sharding.md)
+- [MS02 - What is Monolithic Architecture](../Answers/14%20-%20Microservices%20Architecture/MS02%20-%20What%20is%20Monolithic%20Architecture.md)
+- [MS04 - Advantages and disadvantages of Microservices](../Answers/14%20-%20Microservices%20Architecture/MS04%20-%20Advantages%20and%20disadvantages%20of%20Microservices.md)
+- [MS05 - When should we use Microservices](../Answers/14%20-%20Microservices%20Architecture/MS05%20-%20When%20should%20we%20use%20Microservices.md)
+- [MS07 - What is Service Discovery](../Answers/14%20-%20Microservices%20Architecture/MS07%20-%20What%20is%20Service%20Discovery.md)
+- [MS08 - What is Service-to-Service Communication](../Answers/14%20-%20Microservices%20Architecture/MS08%20-%20What%20is%20Service-to-Service%20Communication.md)
+- [MS11 - What is RabbitMQ](../Answers/14%20-%20Microservices%20Architecture/MS11%20-%20What%20is%20RabbitMQ.md)
+- [MS13 - What is Event-Driven Architecture](../Answers/14%20-%20Microservices%20Architecture/MS13%20-%20What%20is%20Event-Driven%20Architecture.md)
+- [MS15 - What is Retry Pattern](../Answers/14%20-%20Microservices%20Architecture/MS15%20-%20What%20is%20Retry%20Pattern.md)
+- [MS17 - What is Distributed Logging](../Answers/14%20-%20Microservices%20Architecture/MS17%20-%20What%20is%20Distributed%20Logging.md)
+- [MS18 - What is Distributed Tracing](../Answers/14%20-%20Microservices%20Architecture/MS18%20-%20What%20is%20Distributed%20Tracing.md)
+- [MS19 - How do you handle authentication in Microservices](../Answers/14%20-%20Microservices%20Architecture/MS19%20-%20How%20do%20you%20handle%20authentication%20in%20Microservices.md)
+- [MS20 - How do you handle distributed transactions](../Answers/14%20-%20Microservices%20Architecture/MS20%20-%20How%20do%20you%20handle%20distributed%20transactions.md)
+- [P08 - How do you identify a slow API](../Answers/15%20-%20Performance%20and%20Scalability/P08%20-%20How%20do%20you%20identify%20a%20slow%20API.md)
+- [P09 - How do you identify memory leaks](../Answers/15%20-%20Performance%20and%20Scalability/P09%20-%20How%20do%20you%20identify%20memory%20leaks.md)
+- [T02 - What is Integration Testing](../Answers/16%20-%20Testing%2C%20Deployment%20and%20Production/T02%20-%20What%20is%20Integration%20Testing.md)
+- [T03 - What is Jest](../Answers/16%20-%20Testing%2C%20Deployment%20and%20Production/T03%20-%20What%20is%20Jest.md)
+- [T04 - What is Supertest](../Answers/16%20-%20Testing%2C%20Deployment%20and%20Production/T04%20-%20What%20is%20Supertest.md)
+- [T07 - How do you deploy a Node.js application](../Answers/16%20-%20Testing%2C%20Deployment%20and%20Production/T07%20-%20How%20do%20you%20deploy%20a%20Node.js%20application.md)
+- [T09 - How do you manage development and production environments](../Answers/16%20-%20Testing%2C%20Deployment%20and%20Production/T09%20-%20How%20do%20you%20manage%20development%20and%20production%20environments.md)
+- [T11 - How do you debug production issues](../Answers/16%20-%20Testing%2C%20Deployment%20and%20Production/T11%20-%20How%20do%20you%20debug%20production%20issues.md)
+- [T12 - How do you monitor a Node.js application](../Answers/16%20-%20Testing%2C%20Deployment%20and%20Production/T12%20-%20How%20do%20you%20monitor%20a%20Node.js%20application.md)
+
+## SQL & TypeScript Extras
+- [SQL04 - Difference between WHERE and HAVING](../Answers/20%20-%20SQL%20Basics/SQL04%20-%20Difference%20between%20WHERE%20and%20HAVING.md)
+- [SQL06 - What is Normalization](../Answers/20%20-%20SQL%20Basics/SQL06%20-%20What%20is%20Normalization.md)
+- [TS05 - What are Union and Intersection Types](../Answers/21%20-%20TypeScript%20Basics/TS05%20-%20What%20are%20Union%20and%20Intersection%20Types.md)
+- [TS06 - What are Utility Types (Partial, Pick, Omit)](../Answers/21%20-%20TypeScript%20Basics/TS06%20-%20What%20are%20Utility%20Types%20%28Partial%2C%20Pick%2C%20Omit%29.md)

@@ -1,0 +1,36 @@
+# 🟡 MEDIUM Priority — Very Common (2–4+ Years & Follow-Ups)
+
+## Operators & Modeling
+- [MQ01 - Comparison Operators ($eq, $ne, $gt, $lt, $in, $nin)](../Answers/02%20-%20Querying%20and%20Update%20Operators/MQ01%20-%20Comparison%20Operators%20%28%24eq%2C%20%24ne%2C%20%24gt%2C%20%24lt%2C%20%24in%2C%20%24nin%29.md)
+- [MQ02 - Logical and Element Operators ($and, $or, $not, $exists, $type)](../Answers/02%20-%20Querying%20and%20Update%20Operators/MQ02%20-%20Logical%20and%20Element%20Operators%20%28%24and%2C%20%24or%2C%20%24not%2C%20%24exists%2C%20%24type%29.md)
+- [MQ03 - Array Query Operators ($all, $elemMatch, $size)](../Answers/02%20-%20Querying%20and%20Update%20Operators/MQ03%20-%20Array%20Query%20Operators%20%28%24all%2C%20%24elemMatch%2C%20%24size%29.md)
+- [MQ05 - Projection, Sorting, Skipping and Limiting](../Answers/02%20-%20Querying%20and%20Update%20Operators/MQ05%20-%20Projection%2C%20Sorting%2C%20Skipping%20and%20Limiting.md)
+- [MQ06 - Upsert in MongoDB (updateOne with upsert true)](../Answers/02%20-%20Querying%20and%20Update%20Operators/MQ06%20-%20Upsert%20in%20MongoDB%20%28updateOne%20with%20upsert%20true%29.md)
+- [MD02 - Many-to-Many Relationships in MongoDB](../Answers/03%20-%20Data%20Modeling%20and%20Relationships/MD02%20-%20Many-to-Many%20Relationships%20in%20MongoDB.md)
+- [MD04 - Document Size Limit (16MB) and How to Handle Large Data](../Answers/03%20-%20Data%20Modeling%20and%20Relationships/MD04%20-%20Document%20Size%20Limit%20%2816MB%29%20and%20How%20to%20Handle%20Large%20Data.md)
+- [MD06 - Normalization vs Denormalization in MongoDB](../Answers/03%20-%20Data%20Modeling%20and%20Relationships/MD06%20-%20Normalization%20vs%20Denormalization%20in%20MongoDB.md)
+
+## Indexing, Aggregation & Mongoose
+- [MI02 - Types of Indexes (Single, Compound, Multikey, Text, TTL, Sparse, Partial)](../Answers/04%20-%20Indexing%20and%20Performance/MI02%20-%20Types%20of%20Indexes%20%28Single%2C%20Compound%2C%20Multikey%2C%20Text%2C%20TTL%2C%20Sparse%2C%20Partial%29.md)
+- [MI04 - ESR Rule (Equality, Sort, Range) for Compound Indexes](../Answers/04%20-%20Indexing%20and%20Performance/MI04%20-%20ESR%20Rule%20%28Equality%2C%20Sort%2C%20Range%29%20for%20Compound%20Indexes.md)
+- [MI07 - Pagination Performance (skip-limit vs Cursor Pagination)](../Answers/04%20-%20Indexing%20and%20Performance/MI07%20-%20Pagination%20Performance%20%28skip-limit%20vs%20Cursor%20Pagination%29.md)
+- [MA04 - $unwind Stage for Array Processing](../Answers/05%20-%20Aggregation%20Framework/MA04%20-%20%24unwind%20Stage%20for%20Array%20Processing.md)
+- [MA05 - $addFields, $facet and $bucket Stages](../Answers/05%20-%20Aggregation%20Framework/MA05%20-%20%24addFields%2C%20%24facet%20and%20%24bucket%20Stages.md)
+- [MA06 - Aggregation Performance Optimization Best Practices](../Answers/05%20-%20Aggregation%20Framework/MA06%20-%20Aggregation%20Performance%20Optimization%20Best%20Practices.md)
+- [MG03 - Mongoose Middleware (pre and post Hooks)](../Answers/06%20-%20Mongoose%20ODM%20%28Node.js%29/MG03%20-%20Mongoose%20Middleware%20%28pre%20and%20post%20Hooks%29.md)
+- [MG06 - Virtuals, Statics and Instance Methods in Mongoose](../Answers/06%20-%20Mongoose%20ODM%20%28Node.js%29/MG06%20-%20Virtuals%2C%20Statics%20and%20Instance%20Methods%20in%20Mongoose.md)
+- [MG08 - Handling Mongoose Errors (CastError, ValidationError, 11000)](../Answers/06%20-%20Mongoose%20ODM%20%28Node.js%29/MG08%20-%20Handling%20Mongoose%20Errors%20%28CastError%2C%20ValidationError%2C%2011000%29.md)
+
+## Transactions, Scaling, Project Design & Queries
+- [MT02 - How MongoDB ACID Transactions Work in Mongoose](../Answers/07%20-%20Transactions%20and%20Concurrency/MT02%20-%20How%20MongoDB%20ACID%20Transactions%20Work%20in%20Mongoose.md)
+- [MS01 - What is a Replica Set and Automatic Failover](../Answers/08%20-%20Replication%2C%20Sharding%20and%20Scaling/MS01%20-%20What%20is%20a%20Replica%20Set%20and%20Automatic%20Failover.md)
+- [MS06 - Connection Pooling in MongoDB and Mongoose](../Answers/08%20-%20Replication%2C%20Sharding%20and%20Scaling/MS06%20-%20Connection%20Pooling%20in%20MongoDB%20and%20Mongoose.md)
+- [MP01 - Designing E-commerce Schema in MongoDB](../Answers/10%20-%20Real%20Project%20Design/MP01%20-%20Designing%20E-commerce%20Schema%20in%20MongoDB.md)
+- [MP02 - Implementing Soft Delete with Partial Unique Index](../Answers/10%20-%20Real%20Project%20Design/MP02%20-%20Implementing%20Soft%20Delete%20with%20Partial%20Unique%20Index.md)
+- [MP03 - Designing OTP-Session Expiry with TTL Indexes](../Answers/10%20-%20Real%20Project%20Design/MP03%20-%20Designing%20OTP-Session%20Expiry%20with%20TTL%20Indexes.md)
+- [MP05 - Avoiding N+1 Queries in Node.js + MongoDB](../Answers/10%20-%20Real%20Project%20Design/MP05%20-%20Avoiding%20N%2B1%20Queries%20in%20Node.js%20%2B%20MongoDB.md)
+- [MIQ02 - Calculate Total Sales and Top N Products Per Category](../Answers/11%20-%20Top%20Interview%20Queries%20and%20Scenarios/MIQ02%20-%20Calculate%20Total%20Sales%20and%20Top%20N%20Products%20Per%20Category.md)
+- [MIQ03 - Update Nested Array Element Safely ($ positional operator)](../Answers/11%20-%20Top%20Interview%20Queries%20and%20Scenarios/MIQ03%20-%20Update%20Nested%20Array%20Element%20Safely%20%28%24%20positional%20operator%29.md)
+- [MIQ04 - Paginated Search with Total Count Using $facet](../Answers/11%20-%20Top%20Interview%20Queries%20and%20Scenarios/MIQ04%20-%20Paginated%20Search%20with%20Total%20Count%20Using%20%24facet.md)
+- [MIQ05 - Inventory Deduction Safely Without Overselling](../Answers/11%20-%20Top%20Interview%20Queries%20and%20Scenarios/MIQ05%20-%20Inventory%20Deduction%20Safely%20Without%20Overselling.md)
+- [MIQ07 - MongoDB Common Commands Cheat Sheet](../Answers/11%20-%20Top%20Interview%20Queries%20and%20Scenarios/MIQ07%20-%20MongoDB%20Common%20Commands%20Cheat%20Sheet.md)

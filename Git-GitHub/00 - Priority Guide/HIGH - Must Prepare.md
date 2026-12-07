@@ -1,0 +1,11 @@
+# 🔴 HIGH Priority — Must Prepare (Git & GitHub)
+
+- [GF01 - Difference between Git and GitHub](../Answers/01%20-%20Git%20Fundamentals/GF01%20-%20Difference%20between%20Git%20and%20GitHub.md)
+- [GF02 - Git Workflow (Working Directory, Staging Area, Local Repo, Remote)](../Answers/01%20-%20Git%20Fundamentals/GF02%20-%20Git%20Workflow%20%28Working%20Directory%2C%20Staging%20Area%2C%20Local%20Repo%2C%20Remote%29.md)
+- [GF03 - Basic Git Commands (init, clone, add, commit, status, log)](../Answers/01%20-%20Git%20Fundamentals/GF03%20-%20Basic%20Git%20Commands%20%28init%2C%20clone%2C%20add%2C%20commit%2C%20status%2C%20log%29.md)
+- [GF05 - Difference between git fetch and git pull](../Answers/01%20-%20Git%20Fundamentals/GF05%20-%20Difference%20between%20git%20fetch%20and%20git%20pull.md)
+- [GB02 - Difference between git merge and git rebase](../Answers/02%20-%20Branching%2C%20Merging%20and%20Rebasing/GB02%20-%20Difference%20between%20git%20merge%20and%20git%20rebase.md)
+- [GB04 - How to Resolve Merge Conflicts Step by Step](../Answers/02%20-%20Branching%2C%20Merging%20and%20Rebasing/GB04%20-%20How%20to%20Resolve%20Merge%20Conflicts%20Step%20by%20Step.md)
+- [GU01 - Difference between git reset (--soft, --mixed, --hard) and git revert](../Answers/03%20-%20Undoing%20Changes%20and%20History/GU01%20-%20Difference%20between%20git%20reset%20%28--soft%2C%20--mixed%2C%20--hard%29%20and%20git%20revert.md)
+- [GU02 - What is git stash and how to use it](../Answers/03%20-%20Undoing%20Changes%20and%20History/GU02%20-%20What%20is%20git%20stash%20and%20how%20to%20use%20it.md)
+- [GH01 - What is a Pull Request (PR) and Code Review Best Practices](../Answers/04%20-%20GitHub%2C%20PRs%20and%20Workflows/GH01%20-%20What%20is%20a%20Pull%20Request%20%28PR%29%20and%20Code%20Review%20Best%20Practices.md)

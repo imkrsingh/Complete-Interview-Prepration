@@ -1,0 +1,13 @@
+# 🔴 HIGH Priority — Must Prepare (Redis)
+
+- [RF01 - What is Redis and why is it so fast](../Answers/01%20-%20Redis%20Fundamentals%20and%20Data%20Types/RF01%20-%20What%20is%20Redis%20and%20why%20is%20it%20so%20fast.md)
+- [RF02 - Common Redis Data Types (String, Hash, List, Set, Sorted Set)](../Answers/01%20-%20Redis%20Fundamentals%20and%20Data%20Types/RF02%20-%20Common%20Redis%20Data%20Types%20%28String%2C%20Hash%2C%20List%2C%20Set%2C%20Sorted%20Set%29.md)
+- [RF03 - What is TTL (Expire) and Eviction Policies (LRU, LFU)](../Answers/01%20-%20Redis%20Fundamentals%20and%20Data%20Types/RF03%20-%20What%20is%20TTL%20%28Expire%29%20and%20Eviction%20Policies%20%28LRU%2C%20LFU%29.md)
+- [RF05 - Connecting Node.js to Redis (ioredis)](../Answers/01%20-%20Redis%20Fundamentals%20and%20Data%20Types/RF05%20-%20Connecting%20Node.js%20to%20Redis%20%28ioredis%29.md)
+- [RC01 - Cache-Aside Pattern in Node.js (Read-Through vs Write-Through)](../Answers/02%20-%20Caching%20Patterns%20and%20Real%20Use%20Cases/RC01%20-%20Cache-Aside%20Pattern%20in%20Node.js%20%28Read-Through%20vs%20Write-Through%29.md)
+- [RC02 - Cache Invalidation Strategies (When Data Updates)](../Answers/02%20-%20Caching%20Patterns%20and%20Real%20Use%20Cases/RC02%20-%20Cache%20Invalidation%20Strategies%20%28When%20Data%20Updates%29.md)
+- [RC04 - Using Redis for Session Storage and JWT Blacklisting](../Answers/02%20-%20Caching%20Patterns%20and%20Real%20Use%20Cases/RC04%20-%20Using%20Redis%20for%20Session%20Storage%20and%20JWT%20Blacklisting.md)
+- [RC05 - Building Rate Limiting with Redis (INCR + EXPIRE)](../Answers/02%20-%20Caching%20Patterns%20and%20Real%20Use%20Cases/RC05%20-%20Building%20Rate%20Limiting%20with%20Redis%20%28INCR%20%2B%20EXPIRE%29.md)
+- [RP03 - Background Job Queues with Redis and BullMQ](../Answers/03%20-%20Pub-Sub%2C%20Streams%20and%20Queues/RP03%20-%20Background%20Job%20Queues%20with%20Redis%20and%20BullMQ.md)
+- [BM01 - What is BullMQ and how does it work internally with Redis](../Answers/05%20-%20BullMQ%20%28Node.js%20Job%20Queues%29/BM01%20-%20What%20is%20BullMQ%20and%20how%20does%20it%20work%20internally%20with%20Redis.md)
+- [BM02 - Queue vs Worker vs QueueEvents in BullMQ](../Answers/05%20-%20BullMQ%20%28Node.js%20Job%20Queues%29/BM02%20-%20Queue%20vs%20Worker%20vs%20QueueEvents%20in%20BullMQ.md)

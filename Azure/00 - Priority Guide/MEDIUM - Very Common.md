@@ -1,0 +1,11 @@
+# 🟡 MEDIUM Priority — Very Common (Azure)
+
+1. [AZ01 - What is Azure, Subscriptions, Resource Groups and Regions](../Answers/01%20-%20Azure%20Core%2C%20Identity%20and%20Networking/AZ01%20-%20What%20is%20Azure%2C%20Subscriptions%2C%20Resource%20Groups%20and%20Regions.md)
+2. [AC02 - What is Azure Functions (Serverless, Triggers and Cold Starts)](../Answers/02%20-%20Compute%2C%20Load%20Balancing%20and%20Databases/AC02%20-%20What%20is%20Azure%20Functions%20%28Serverless%2C%20Triggers%20and%20Cold%20Starts%29.md)
+3. [AC03 - What is Azure Load Balancer vs Application Gateway (WAF)](../Answers/02%20-%20Compute%2C%20Load%20Balancing%20and%20Databases/AC03%20-%20What%20is%20Azure%20Load%20Balancer%20vs%20Application%20Gateway%20%28WAF%29.md)
+4. [AC04 - What is Azure API Management (APIM)](../Answers/02%20-%20Compute%2C%20Load%20Balancing%20and%20Databases/AC04%20-%20What%20is%20Azure%20API%20Management%20%28APIM%29.md)
+5. [AM03 - What is Azure Monitor, Log Analytics and Application Insights](../Answers/03%20-%20Messaging%2C%20CI-CD%20and%20Observability/AM03%20-%20What%20is%20Azure%20Monitor%2C%20Log%20Analytics%20and%20Application%20Insights.md)
+6. [AM06 - CI-CD on Azure (Azure DevOps Pipelines and GitHub Actions with OIDC)](../Answers/03%20-%20Messaging%2C%20CI-CD%20and%20Observability/AM06%20-%20CI-CD%20on%20Azure%20%28Azure%20DevOps%20Pipelines%20and%20GitHub%20Actions%20with%20OIDC%29.md)
+7. [AP01 - Debugging 502 or 504 Timeout on Azure App Service and Application Gateway](../Answers/04%20-%20Production%20Scenarios%2C%20Security%20and%20Cost%20Optimization/AP01%20-%20Debugging%20502%20or%20504%20Timeout%20on%20Azure%20App%20Service%20and%20Application%20Gateway.md)
+8. [AP03 - Handling High Traffic Spikes in Azure (Autoscale, Redis, Service Bus)](../Answers/04%20-%20Production%20Scenarios%2C%20Security%20and%20Cost%20Optimization/AP03%20-%20Handling%20High%20Traffic%20Spikes%20in%20Azure%20%28Autoscale%2C%20Redis%2C%20Service%20Bus%29.md)
+9. [AP04 - Zero-Downtime Deployment with Azure App Service Deployment Slots](../Answers/04%20-%20Production%20Scenarios%2C%20Security%20and%20Cost%20Optimization/AP04%20-%20Zero-Downtime%20Deployment%20with%20Azure%20App%20Service%20Deployment%20Slots.md)

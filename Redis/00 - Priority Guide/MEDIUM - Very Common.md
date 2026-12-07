@@ -1,0 +1,13 @@
+# 🟡 MEDIUM Priority — Very Common (Redis)
+
+- [RF04 - Redis Persistence (RDB Snapshots vs AOF)](../Answers/01%20-%20Redis%20Fundamentals%20and%20Data%20Types/RF04%20-%20Redis%20Persistence%20%28RDB%20Snapshots%20vs%20AOF%29.md)
+- [RF06 - Common Redis CLI Commands Cheat Sheet](../Answers/01%20-%20Redis%20Fundamentals%20and%20Data%20Types/RF06%20-%20Common%20Redis%20CLI%20Commands%20Cheat%20Sheet.md)
+- [RC03 - Cache Stampede (Thundering Herd) and Cache Penetration](../Answers/02%20-%20Caching%20Patterns%20and%20Real%20Use%20Cases/RC03%20-%20Cache%20Stampede%20%28Thundering%20Herd%29%20and%20Cache%20Penetration.md)
+- [RC06 - Building Leaderboards with Redis Sorted Sets (ZADD, ZREVRANGE)](../Answers/02%20-%20Caching%20Patterns%20and%20Real%20Use%20Cases/RC06%20-%20Building%20Leaderboards%20with%20Redis%20Sorted%20Sets%20%28ZADD%2C%20ZREVRANGE%29.md)
+- [RC07 - Storing OTPs and Temporary Tokens in Redis](../Answers/02%20-%20Caching%20Patterns%20and%20Real%20Use%20Cases/RC07%20-%20Storing%20OTPs%20and%20Temporary%20Tokens%20in%20Redis.md)
+- [RP01 - Redis Pub-Sub Explained (and Socket.IO Redis Adapter)](../Answers/03%20-%20Pub-Sub%2C%20Streams%20and%20Queues/RP01%20-%20Redis%20Pub-Sub%20Explained%20%28and%20Socket.IO%20Redis%20Adapter%29.md)
+- [RP04 - Distributed Locks in Redis (SET NX PX and Redlock)](../Answers/03%20-%20Pub-Sub%2C%20Streams%20and%20Queues/RP04%20-%20Distributed%20Locks%20in%20Redis%20%28SET%20NX%20PX%20and%20Redlock%29.md)
+- [RS04 - Redis Best Practices and Common Pitfalls (KEYS vs SCAN, Big Keys)](../Answers/04%20-%20Scaling%20and%20Production/RS04%20-%20Redis%20Best%20Practices%20and%20Common%20Pitfalls%20%28KEYS%20vs%20SCAN%2C%20Big%20Keys%29.md)
+- [BM03 - BullMQ Job Lifecycle and Stalled Jobs (lockDuration)](../Answers/05%20-%20BullMQ%20%28Node.js%20Job%20Queues%29/BM03%20-%20BullMQ%20Job%20Lifecycle%20and%20Stalled%20Jobs%20%28lockDuration%29.md)
+- [BM04 - Retries, Exponential Backoff, Rate Limiting and Concurrency](../Answers/05%20-%20BullMQ%20%28Node.js%20Job%20Queues%29/BM04%20-%20Retries%2C%20Exponential%20Backoff%2C%20Rate%20Limiting%20and%20Concurrency.md)
+- [BM06 - BullMQ vs RabbitMQ vs AWS SQS (When to Use Which)](../Answers/05%20-%20BullMQ%20%28Node.js%20Job%20Queues%29/BM06%20-%20BullMQ%20vs%20RabbitMQ%20vs%20AWS%20SQS%20%28When%20to%20Use%20Which%29.md)

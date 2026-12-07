@@ -1,0 +1,11 @@
+# 🔴 HIGH Priority — Must Prepare (Azure)
+
+1. [AZ02 - What is Microsoft Entra ID (Azure AD), RBAC and Managed Identities](../Answers/01%20-%20Azure%20Core%2C%20Identity%20and%20Networking/AZ02%20-%20What%20is%20Microsoft%20Entra%20ID%20%28Azure%20AD%29%2C%20RBAC%20and%20Managed%20Identities.md)
+2. [AZ03 - What is Azure VNet (Subnets, NSG, VNet Peering and NAT Gateway)](../Answers/01%20-%20Azure%20Core%2C%20Identity%20and%20Networking/AZ03%20-%20What%20is%20Azure%20VNet%20%28Subnets%2C%20NSG%2C%20VNet%20Peering%20and%20NAT%20Gateway%29.md)
+3. [AZ04 - What is Azure Blob Storage (Tiers, SAS Tokens and Lifecycle)](../Answers/01%20-%20Azure%20Core%2C%20Identity%20and%20Networking/AZ04%20-%20What%20is%20Azure%20Blob%20Storage%20%28Tiers%2C%20SAS%20Tokens%20and%20Lifecycle%29.md)
+4. [AC01 - What is Azure App Service vs Virtual Machines (VM) vs VMSS](../Answers/02%20-%20Compute%2C%20Load%20Balancing%20and%20Databases/AC01%20-%20What%20is%20Azure%20App%20Service%20vs%20Virtual%20Machines%20%28VM%29%20vs%20VMSS.md)
+5. [AC05 - What is Azure SQL Database vs Cosmos DB](../Answers/02%20-%20Compute%2C%20Load%20Balancing%20and%20Databases/AC05%20-%20What%20is%20Azure%20SQL%20Database%20vs%20Cosmos%20DB.md)
+6. [AM01 - Difference between Azure Service Bus, Event Grid and Event Hubs](../Answers/03%20-%20Messaging%2C%20CI-CD%20and%20Observability/AM01%20-%20Difference%20between%20Azure%20Service%20Bus%2C%20Event%20Grid%20and%20Event%20Hubs.md)
+7. [AM04 - What is Azure Key Vault (Secrets, Keys and Certificates)](../Answers/03%20-%20Messaging%2C%20CI-CD%20and%20Observability/AM04%20-%20What%20is%20Azure%20Key%20Vault%20%28Secrets%2C%20Keys%20and%20Certificates%29.md)
+8. [AM05 - Deploying Node.js App on Azure (App Service vs Container Apps vs AKS)](../Answers/03%20-%20Messaging%2C%20CI-CD%20and%20Observability/AM05%20-%20Deploying%20Node.js%20App%20on%20Azure%20%28App%20Service%20vs%20Container%20Apps%20vs%20AKS%29.md)
+9. [AP02 - Securing Azure Blob Storage and Uploading Files via SAS Tokens](../Answers/04%20-%20Production%20Scenarios%2C%20Security%20and%20Cost%20Optimization/AP02%20-%20Securing%20Azure%20Blob%20Storage%20and%20Uploading%20Files%20via%20SAS%20Tokens.md)

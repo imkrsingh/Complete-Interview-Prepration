@@ -1,0 +1,12 @@
+# 🟡 MEDIUM Priority — Very Common (Git & GitHub)
+
+- [GF04 - What is .gitignore and how to stop tracking an already committed file](../Answers/01%20-%20Git%20Fundamentals/GF04%20-%20What%20is%20.gitignore%20and%20how%20to%20stop%20tracking%20an%20already%20committed%20file.md)
+- [GB01 - What is Git Branching and checkout vs switch](../Answers/02%20-%20Branching%2C%20Merging%20and%20Rebasing/GB01%20-%20What%20is%20Git%20Branching%20and%20checkout%20vs%20switch.md)
+- [GB03 - What is Fast-Forward vs 3-Way Merge vs Squash Merge](../Answers/02%20-%20Branching%2C%20Merging%20and%20Rebasing/GB03%20-%20What%20is%20Fast-Forward%20vs%203-Way%20Merge%20vs%20Squash%20Merge.md)
+- [GB05 - What is git cherry-pick and when to use it](../Answers/02%20-%20Branching%2C%20Merging%20and%20Rebasing/GB05%20-%20What%20is%20git%20cherry-pick%20and%20when%20to%20use%20it.md)
+- [GU03 - How to Change the Last Commit Message or Add Files (amend)](../Answers/03%20-%20Undoing%20Changes%20and%20History/GU03%20-%20How%20to%20Change%20the%20Last%20Commit%20Message%20or%20Add%20Files%20%28amend%29.md)
+- [GU04 - What is Interactive Rebase (git rebase -i) for Squashing Commits](../Answers/03%20-%20Undoing%20Changes%20and%20History/GU04%20-%20What%20is%20Interactive%20Rebase%20%28git%20rebase%20-i%29%20for%20Squashing%20Commits.md)
+- [GH02 - Difference between Fork and Clone](../Answers/04%20-%20GitHub%2C%20PRs%20and%20Workflows/GH02%20-%20Difference%20between%20Fork%20and%20Clone.md)
+- [GH03 - SSH Keys vs HTTPS and Personal Access Tokens (PAT)](../Answers/04%20-%20GitHub%2C%20PRs%20and%20Workflows/GH03%20-%20SSH%20Keys%20vs%20HTTPS%20and%20Personal%20Access%20Tokens%20%28PAT%29.md)
+- [GH05 - What are GitHub Actions (Basic Node.js CI Workflow)](../Answers/04%20-%20GitHub%2C%20PRs%20and%20Workflows/GH05%20-%20What%20are%20GitHub%20Actions%20%28Basic%20Node.js%20CI%20Workflow%29.md)
+- [GH06 - Git Common Interview Scenarios and Cheat Sheet](../Answers/04%20-%20GitHub%2C%20PRs%20and%20Workflows/GH06%20-%20Git%20Common%20Interview%20Scenarios%20and%20Cheat%20Sheet.md)

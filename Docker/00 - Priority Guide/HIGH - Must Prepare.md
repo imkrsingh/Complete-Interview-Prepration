@@ -1,0 +1,12 @@
+# 🔴 HIGH Priority — Must Prepare (Docker)
+
+- [DF01 - What is Docker and why use it](../Answers/01%20-%20Docker%20Fundamentals/DF01%20-%20What%20is%20Docker%20and%20why%20use%20it.md)
+- [DF02 - Difference between Docker Image and Container](../Answers/01%20-%20Docker%20Fundamentals/DF02%20-%20Difference%20between%20Docker%20Image%20and%20Container.md)
+- [DF03 - Difference between Docker and Virtual Machine (VM)](../Answers/01%20-%20Docker%20Fundamentals/DF03%20-%20Difference%20between%20Docker%20and%20Virtual%20Machine%20%28VM%29.md)
+- [DF04 - What is Dockerfile and its main instructions](../Answers/01%20-%20Docker%20Fundamentals/DF04%20-%20What%20is%20Dockerfile%20and%20its%20main%20instructions.md)
+- [DF05 - What is .dockerignore and why is it important](../Answers/01%20-%20Docker%20Fundamentals/DF05%20-%20What%20is%20.dockerignore%20and%20why%20is%20it%20important.md)
+- [DI03 - Difference between CMD and ENTRYPOINT](../Answers/02%20-%20Images%2C%20Layers%20and%20Node.js%20Best%20Practices/DI03%20-%20Difference%20between%20CMD%20and%20ENTRYPOINT.md)
+- [DI04 - What is Multi-Stage Docker Build (for Node.js)](../Answers/02%20-%20Images%2C%20Layers%20and%20Node.js%20Best%20Practices/DI04%20-%20What%20is%20Multi-Stage%20Docker%20Build%20%28for%20Node.js%29.md)
+- [DI06 - Writing a Production Dockerfile for Node.js](../Answers/02%20-%20Images%2C%20Layers%20and%20Node.js%20Best%20Practices/DI06%20-%20Writing%20a%20Production%20Dockerfile%20for%20Node.js.md)
+- [DN01 - What are Docker Volumes vs Bind Mounts](../Answers/03%20-%20Volumes%2C%20Networking%20and%20Docker%20Compose/DN01%20-%20What%20are%20Docker%20Volumes%20vs%20Bind%20Mounts.md)
+- [DN04 - What is Docker Compose and why use it](../Answers/03%20-%20Volumes%2C%20Networking%20and%20Docker%20Compose/DN04%20-%20What%20is%20Docker%20Compose%20and%20why%20use%20it.md)

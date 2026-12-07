@@ -1,0 +1,12 @@
+# 🟡 MEDIUM Priority — Very Common (Docker)
+
+- [DF06 - Common Docker Commands Cheat Sheet](../Answers/01%20-%20Docker%20Fundamentals/DF06%20-%20Common%20Docker%20Commands%20Cheat%20Sheet.md)
+- [DI01 - How Docker Image Layers and Build Cache Work](../Answers/02%20-%20Images%2C%20Layers%20and%20Node.js%20Best%20Practices/DI01%20-%20How%20Docker%20Image%20Layers%20and%20Build%20Cache%20Work.md)
+- [DI02 - Difference between COPY and ADD in Dockerfile](../Answers/02%20-%20Images%2C%20Layers%20and%20Node.js%20Best%20Practices/DI02%20-%20Difference%20between%20COPY%20and%20ADD%20in%20Dockerfile.md)
+- [DI05 - How to Reduce Docker Image Size (Alpine, npm ci, non-root)](../Answers/02%20-%20Images%2C%20Layers%20and%20Node.js%20Best%20Practices/DI05%20-%20How%20to%20Reduce%20Docker%20Image%20Size%20%28Alpine%2C%20npm%20ci%2C%20non-root%29.md)
+- [DN02 - Docker Networking (Bridge, Host, None)](../Answers/03%20-%20Volumes%2C%20Networking%20and%20Docker%20Compose/DN02%20-%20Docker%20Networking%20%28Bridge%2C%20Host%2C%20None%29.md)
+- [DN03 - What is Port Mapping (-p 3000 3000) and EXPOSE](../Answers/03%20-%20Volumes%2C%20Networking%20and%20Docker%20Compose/DN03%20-%20What%20is%20Port%20Mapping%20%28-p%203000%203000%29%20and%20EXPOSE.md)
+- [DN05 - Writing docker-compose.yml for Node + MongoDB + Redis](../Answers/03%20-%20Volumes%2C%20Networking%20and%20Docker%20Compose/DN05%20-%20Writing%20docker-compose.yml%20for%20Node%20%2B%20MongoDB%20%2B%20Redis.md)
+- [DN06 - How Containers Talk to Each Other by Service Name](../Answers/03%20-%20Volumes%2C%20Networking%20and%20Docker%20Compose/DN06%20-%20How%20Containers%20Talk%20to%20Each%20Other%20by%20Service%20Name.md)
+- [DP01 - Passing Environment Variables Safely in Docker](../Answers/04%20-%20Production%2C%20Security%20and%20Debugging/DP01%20-%20Passing%20Environment%20Variables%20Safely%20in%20Docker.md)
+- [DP04 - Debugging Containers (docker logs, exec, inspect, stats)](../Answers/04%20-%20Production%2C%20Security%20and%20Debugging/DP04%20-%20Debugging%20Containers%20%28docker%20logs%2C%20exec%2C%20inspect%2C%20stats%29.md)

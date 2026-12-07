@@ -1,0 +1,47 @@
+# 🟡 MEDIUM Priority — Very Common (Backend, 2–4+ Years & Follow-Ups)
+
+HIGH ke baad ye cover karo — PostgreSQL internals, JSONB, Node.js integration, aur real-world schema design yahin se aate hain.
+
+## Fundamentals, Querying & Advanced SQL
+- [F01 - What is PostgreSQL and how does it differ from MySQL](../Answers/01%20-%20SQL%20Fundamentals/F01%20-%20What%20is%20PostgreSQL%20and%20how%20does%20it%20differ%20from%20MySQL.md)
+- [F02 - Difference between Database, Schema and Table](../Answers/01%20-%20SQL%20Fundamentals/F02%20-%20Difference%20between%20Database%2C%20Schema%20and%20Table.md)
+- [F03 - Common PostgreSQL Data Types (INT, VARCHAR, TEXT, BOOLEAN, TIMESTAMP, UUID)](../Answers/01%20-%20SQL%20Fundamentals/F03%20-%20Common%20PostgreSQL%20Data%20Types%20%28INT%2C%20VARCHAR%2C%20TEXT%2C%20BOOLEAN%2C%20TIMESTAMP%2C%20UUID%29.md)
+- [F06 - What is DISTINCT and Aliases (AS)](../Answers/01%20-%20SQL%20Fundamentals/F06%20-%20What%20is%20DISTINCT%20and%20Aliases%20%28AS%29.md)
+- [Q04 - How does CASE WHEN work in SQL](../Answers/02%20-%20Querying%20and%20Aggregates/Q04%20-%20How%20does%20CASE%20WHEN%20work%20in%20SQL.md)
+- [Q05 - Common String, Date and Math Functions in PostgreSQL](../Answers/02%20-%20Querying%20and%20Aggregates/Q05%20-%20Common%20String%2C%20Date%20and%20Math%20Functions%20in%20PostgreSQL.md)
+- [R02 - Constraints in SQL (UNIQUE, NOT NULL, CHECK, DEFAULT)](../Answers/03%20-%20Relationships%20and%20Constraints/R02%20-%20Constraints%20in%20SQL%20%28UNIQUE%2C%20NOT%20NULL%2C%20CHECK%2C%20DEFAULT%29.md)
+- [R04 - What is ON DELETE CASCADE vs SET NULL vs RESTRICT](../Answers/03%20-%20Relationships%20and%20Constraints/R04%20-%20What%20is%20ON%20DELETE%20CASCADE%20vs%20SET%20NULL%20vs%20RESTRICT.md)
+- [R06 - What is Self Join and when is it used](../Answers/03%20-%20Relationships%20and%20Constraints/R06%20-%20What%20is%20Self%20Join%20and%20when%20is%20it%20used.md)
+- [A07 - What is a Recursive CTE (Hierarchy Queries)](../Answers/04%20-%20Advanced%20SQL/A07%20-%20What%20is%20a%20Recursive%20CTE%20%28Hierarchy%20Queries%29.md)
+- [A08 - What is UPSERT (INSERT ON CONFLICT) in PostgreSQL](../Answers/04%20-%20Advanced%20SQL/A08%20-%20What%20is%20UPSERT%20%28INSERT%20ON%20CONFLICT%29%20in%20PostgreSQL.md)
+- [W06 - How to calculate Running Total and Moving Average](../Answers/05%20-%20Window%20Functions/W06%20-%20How%20to%20calculate%20Running%20Total%20and%20Moving%20Average.md)
+
+## Concurrency, Indexing, JSONB & Objects
+- [T03 - What is MVCC in PostgreSQL](../Answers/06%20-%20Transactions%20and%20Concurrency/T03%20-%20What%20is%20MVCC%20in%20PostgreSQL.md)
+- [T04 - What are Transaction Isolation Levels](../Answers/06%20-%20Transactions%20and%20Concurrency/T04%20-%20What%20are%20Transaction%20Isolation%20Levels.md)
+- [T05 - What are Locks and Row-Level Locking (FOR UPDATE)](../Answers/06%20-%20Transactions%20and%20Concurrency/T05%20-%20What%20are%20Locks%20and%20Row-Level%20Locking%20%28FOR%20UPDATE%29.md)
+- [T06 - What is a Deadlock and how do you prevent it](../Answers/06%20-%20Transactions%20and%20Concurrency/T06%20-%20What%20is%20a%20Deadlock%20and%20how%20do%20you%20prevent%20it.md)
+- [T07 - Difference between Optimistic and Pessimistic Locking](../Answers/06%20-%20Transactions%20and%20Concurrency/T07%20-%20Difference%20between%20Optimistic%20and%20Pessimistic%20Locking.md)
+- [P02 - Composite, Partial and Expression Indexes in PostgreSQL](../Answers/07%20-%20Performance%20and%20Indexing/P02%20-%20Composite%2C%20Partial%20and%20Expression%20Indexes%20in%20PostgreSQL.md)
+- [P03 - Specialized Indexes (GIN, GiST, BRIN, Hash)](../Answers/07%20-%20Performance%20and%20Indexing/P03%20-%20Specialized%20Indexes%20%28GIN%2C%20GiST%2C%20BRIN%2C%20Hash%29.md)
+- [P05 - Sequential Scan vs Index Scan vs Index Only Scan](../Answers/07%20-%20Performance%20and%20Indexing/P05%20-%20Sequential%20Scan%20vs%20Index%20Scan%20vs%20Index%20Only%20Scan.md)
+- [P06 - What are VACUUM, ANALYZE and Autovacuum in PostgreSQL](../Answers/07%20-%20Performance%20and%20Indexing/P06%20-%20What%20are%20VACUUM%2C%20ANALYZE%20and%20Autovacuum%20in%20PostgreSQL.md)
+- [J01 - Difference between JSON and JSONB in PostgreSQL](../Answers/08%20-%20JSON%20and%20Modern%20Features/J01%20-%20Difference%20between%20JSON%20and%20JSONB%20in%20PostgreSQL.md)
+- [J02 - How to query and index JSONB data](../Answers/08%20-%20JSON%20and%20Modern%20Features/J02%20-%20How%20to%20query%20and%20index%20JSONB%20data.md)
+- [O01 - What is a View vs Materialized View](../Answers/09%20-%20Database%20Objects/O01%20-%20What%20is%20a%20View%20vs%20Materialized%20View.md)
+- [O02 - Difference between Function and Stored Procedure in PostgreSQL](../Answers/09%20-%20Database%20Objects/O02%20-%20Difference%20between%20Function%20and%20Stored%20Procedure%20in%20PostgreSQL.md)
+- [O03 - What are Triggers and when to use them](../Answers/09%20-%20Database%20Objects/O03%20-%20What%20are%20Triggers%20and%20when%20to%20use%20them.md)
+
+## Scaling, Node.js, Schema Design & Queries
+- [L01 - What is Table Partitioning in PostgreSQL](../Answers/10%20-%20Large%20Scale%20Features/L01%20-%20What%20is%20Table%20Partitioning%20in%20PostgreSQL.md)
+- [L03 - What is PgBouncer and why is it used](../Answers/10%20-%20Large%20Scale%20Features/L03%20-%20What%20is%20PgBouncer%20and%20why%20is%20it%20used.md)
+- [N04 - Pagination in PostgreSQL with Node.js (Offset vs Keyset)](../Answers/12%20-%20Node.js%20Integration/N04%20-%20Pagination%20in%20PostgreSQL%20with%20Node.js%20%28Offset%20vs%20Keyset%29.md)
+- [N05 - Bulk Insert in PostgreSQL with Node.js](../Answers/12%20-%20Node.js%20Integration/N05%20-%20Bulk%20Insert%20in%20PostgreSQL%20with%20Node.js.md)
+- [N06 - Handling PostgreSQL Errors in Node.js (23505, 23503)](../Answers/12%20-%20Node.js%20Integration/N06%20-%20Handling%20PostgreSQL%20Errors%20in%20Node.js%20%2823505%2C%2023503%29.md)
+- [D01 - Designing Authentication Schema in PostgreSQL](../Answers/13%20-%20Real%20Project%20Design/D01%20-%20Designing%20Authentication%20Schema%20in%20PostgreSQL.md)
+- [D02 - Designing E-commerce Schema (Users, Products, Orders, Items)](../Answers/13%20-%20Real%20Project%20Design/D02%20-%20Designing%20E-commerce%20Schema%20%28Users%2C%20Products%2C%20Orders%2C%20Items%29.md)
+- [D05 - Implementing Soft Delete in PostgreSQL](../Answers/13%20-%20Real%20Project%20Design/D05%20-%20Implementing%20Soft%20Delete%20in%20PostgreSQL.md)
+- [IQ05 - Employee Manager Hierarchy Query (Self Join & Recursive CTE)](../Answers/14%20-%20Top%20Interview%20Queries%20and%20Scenarios/IQ05%20-%20Employee%20Manager%20Hierarchy%20Query%20%28Self%20Join%20%26%20Recursive%20CTE%29.md)
+- [IQ08 - Find Users Who Ordered in Consecutive Months](../Answers/14%20-%20Top%20Interview%20Queries%20and%20Scenarios/IQ08%20-%20Find%20Users%20Who%20Ordered%20in%20Consecutive%20Months.md)
+- [IQ09 - Common PostgreSQL Commands Cheat Sheet](../Answers/14%20-%20Top%20Interview%20Queries%20and%20Scenarios/IQ09%20-%20Common%20PostgreSQL%20Commands%20Cheat%20Sheet.md)
+- [IQ10 - Debugging a Slow Query Scenario in Interview](../Answers/14%20-%20Top%20Interview%20Queries%20and%20Scenarios/IQ10%20-%20Debugging%20a%20Slow%20Query%20Scenario%20in%20Interview.md)
