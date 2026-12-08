@@ -1,7 +1,7 @@
 # Complete Interview Preparation — Master Roadmap
 
 > **Target Role:** Backend / MERN / Full-Stack Developer (**0 – 5 Years Experience**)  
-> **Total Content:** **695 Q&A Files** across **14 Modules** (every answer includes Simple Interview Answer, Key Points, Examples, and Hindi Summary).
+> **Total Content:** **697 Q&A Files** across **14 Modules** (every answer includes Simple Interview Answer, Key Points, Examples, and Hindi Summary).
 
 ---
 
@@ -15,7 +15,7 @@ Open [SEARCH-INDEX.md](./SEARCH-INDEX.md) on GitHub and press `Ctrl + F` (or `Cm
 
 | # | Module | Q&As | Question Index | Priority Guide |
 | :-: | :--- | :-: | :--- | :--- |
-| 1 | **Node.js & Express.js** | 207 | [Node + Express Questions](./Node/Node.js%20+%20Express.js%20Interview%20Questions.md) · [Node Advance](./Node/Node-Advance-interview.md) | [Priority Guide](./Node/00%20-%20Priority%20Guide/README.md) |
+| 1 | **Node.js & Express.js** | 209 | [Node + Express Questions](./Node/Node.js%20+%20Express.js%20Interview%20Questions.md) · [Node Advance](./Node/Node-Advance-interview.md) | [Priority Guide](./Node/00%20-%20Priority%20Guide/README.md) |
 | 2 | **SQL (PostgreSQL)** | 95 | [SQL-Interview-Questions.md](./SQL/SQL-Interview-Questions.md) | [Priority Guide](./SQL/00%20-%20Priority%20Guide/README.md) |
 | 3 | **MongoDB & Mongoose** | 70 | [MongoDB-Interview-Questions.md](./MongoDB/MongoDB-Interview-Questions.md) | [Priority Guide](./MongoDB/00%20-%20Priority%20Guide/README.md) |
 | 4 | **Full-Stack Scenarios & Logic** | 40 | [Scenario-Logic-Interview-Questions.md](./FullStack-Scenario-Logic/Scenario-Logic-Interview-Questions.md) | [Priority Guide](./FullStack-Scenario-Logic/00%20-%20Priority%20Guide/README.md) |

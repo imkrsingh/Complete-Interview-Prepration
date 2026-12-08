@@ -1,8 +1,8 @@
-﻿# 🔍 Complete Search Index (All 695 Q&As by Module & Category)
+﻿# 🔍 Complete Search Index (All 697 Q&As by Module & Category)
 
 > **GitHub Tip:** Press `Ctrl + F` (or `Cmd + F`) on this page, OR click GitHub's **Outline (☰)** icon at the top-left of this file to jump to any **Module** or **Category**.
 
-## Node (207 Q&As)
+## Node (209 Q&As)
 
 ### 01 - Node.js Fundamentals (10)
 - [Q01 - What is Node.js](./Node/Answers/01%20-%20Node.js%20Fundamentals/Q01%20-%20What%20is%20Node.js.md)
@@ -16,7 +16,7 @@
 - [Q09 - How do you create a server using Node.js](./Node/Answers/01%20-%20Node.js%20Fundamentals/Q09%20-%20How%20do%20you%20create%20a%20server%20using%20Node.js.md)
 - [Q10 - What is the Node.js REPL](./Node/Answers/01%20-%20Node.js%20Fundamentals/Q10%20-%20What%20is%20the%20Node.js%20REPL.md)
 
-### 02 - Express.js Fundamentals (14)
+### 02 - Express.js Fundamentals (15)
 - [Q11 - What is Express.js](./Node/Answers/02%20-%20Express.js%20Fundamentals/Q11%20-%20What%20is%20Express.js.md)
 - [Q12 - Why do we use Express.js](./Node/Answers/02%20-%20Express.js%20Fundamentals/Q12%20-%20Why%20do%20we%20use%20Express.js.md)
 - [Q13 - What is middleware in Express.js](./Node/Answers/02%20-%20Express.js%20Fundamentals/Q13%20-%20What%20is%20middleware%20in%20Express.js.md)
@@ -31,6 +31,7 @@
 - [Q22 - What are HTTP methods](./Node/Answers/02%20-%20Express.js%20Fundamentals/Q22%20-%20What%20are%20HTTP%20methods.md)
 - [Q23 - How do you handle HTTP methods in Express.js](./Node/Answers/02%20-%20Express.js%20Fundamentals/Q23%20-%20How%20do%20you%20handle%20HTTP%20methods%20in%20Express.js.md)
 - [Q24 - What is the app.listen() function](./Node/Answers/02%20-%20Express.js%20Fundamentals/Q24%20-%20What%20is%20the%20app.listen%28%29%20function.md)
+- [Q24A - What are Template Engines in Express.js (EJS, Pug, Handlebars)](./Node/Answers/02%20-%20Express.js%20Fundamentals/Q24A%20-%20What%20are%20Template%20Engines%20in%20Express.js%20%28EJS%2C%20Pug%2C%20Handlebars%29.md)
 
 ### 03 - REST API & HTTP (7)
 - [Q25 - What is a REST API](./Node/Answers/03%20-%20REST%20API%20%26%20HTTP/Q25%20-%20What%20is%20a%20REST%20API.md)
@@ -116,7 +117,7 @@
 - [E12 - How do you implement rate limiting](./Node/Answers/11%20-%20Express.js%20Advanced%20Concepts/E12%20-%20How%20do%20you%20implement%20rate%20limiting.md)
 - [E13 - How do you handle file upload validation](./Node/Answers/11%20-%20Express.js%20Advanced%20Concepts/E13%20-%20How%20do%20you%20handle%20file%20upload%20validation.md)
 
-### 12 - Authentication and Security (15)
+### 12 - Authentication and Security (16)
 - [S01 - Difference between Access Token and Refresh Token](./Node/Answers/12%20-%20Authentication%20and%20Security/S01%20-%20Difference%20between%20Access%20Token%20and%20Refresh%20Token.md)
 - [S02 - How does Refresh Token work](./Node/Answers/12%20-%20Authentication%20and%20Security/S02%20-%20How%20does%20Refresh%20Token%20work.md)
 - [S03 - What is Role-Based Access Control (RBAC)](./Node/Answers/12%20-%20Authentication%20and%20Security/S03%20-%20What%20is%20Role-Based%20Access%20Control%20%28RBAC%29.md)
@@ -132,6 +133,7 @@
 - [S13 - Where should JWT be stored](./Node/Answers/12%20-%20Authentication%20and%20Security/S13%20-%20Where%20should%20JWT%20be%20stored.md)
 - [S14 - How do you prevent brute-force attacks](./Node/Answers/12%20-%20Authentication%20and%20Security/S14%20-%20How%20do%20you%20prevent%20brute-force%20attacks.md)
 - [S15 - How do you validate and sanitize user input](./Node/Answers/12%20-%20Authentication%20and%20Security/S15%20-%20How%20do%20you%20validate%20and%20sanitize%20user%20input.md)
+- [S16 - What is CORS and how does it work in Node.js and Express](./Node/Answers/12%20-%20Authentication%20and%20Security/S16%20-%20What%20is%20CORS%20and%20how%20does%20it%20work%20in%20Node.js%20and%20Express.md)
 
 ### 13 - MongoDB and Mongoose (15)
 - [M01 - What is Mongoose](./Node/Answers/13%20-%20MongoDB%20and%20Mongoose/M01%20-%20What%20is%20Mongoose.md)
