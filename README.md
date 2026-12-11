@@ -19,11 +19,11 @@ Open [SEARCH-INDEX.md](./SEARCH-INDEX.md) on GitHub and press `Ctrl + F` (or `Cm
 | 2 | **SQL (PostgreSQL)** | 95 | [SQL-Interview-Questions.md](./SQL/SQL-Interview-Questions.md) | [Priority Guide](./SQL/00%20-%20Priority%20Guide/README.md) |
 | 3 | **MongoDB & Mongoose** | 70 | [MongoDB-Interview-Questions.md](./MongoDB/MongoDB-Interview-Questions.md) | [Priority Guide](./MongoDB/00%20-%20Priority%20Guide/README.md) |
 | 4 | **Full-Stack Scenarios & Logic** | 40 | [Scenario-Logic-Interview-Questions.md](./FullStack-Scenario-Logic/Scenario-Logic-Interview-Questions.md) | [Priority Guide](./FullStack-Scenario-Logic/00%20-%20Priority%20Guide/README.md) |
-| 5 | **Docker** | 24 | [Docker-Interview-Questions.md](./Docker/Docker-Interview-Questions.md) | [Priority Guide](./Docker/00%20-%20Priority%20Guide/README.md) |
-| 6 | **Git & GitHub** | 24 | [Git-GitHub-Interview-Questions.md](./Git-GitHub/Git-GitHub-Interview-Questions.md) | [Priority Guide](./Git-GitHub/00%20-%20Priority%20Guide/README.md) |
+| 5 | **Docker** | 24 | [Docker-Interview-Questions.md](./DevOps-Cloud/Docker/Docker-Interview-Questions.md) | [Priority Guide](./DevOps-Cloud/Docker/00%20-%20Priority%20Guide/README.md) |
+| 6 | **Git & GitHub** | 24 | [Git-GitHub-Interview-Questions.md](./DevOps-Cloud/Git-GitHub/Git-GitHub-Interview-Questions.md) | [Priority Guide](./DevOps-Cloud/Git-GitHub/00%20-%20Priority%20Guide/README.md) |
 | 7 | **Redis & BullMQ** | 28 | [Redis-Interview-Questions.md](./Redis/Redis-Interview-Questions.md) | [Priority Guide](./Redis/00%20-%20Priority%20Guide/README.md) |
-| 8 | **AWS (Cloud & Deployment)** | 24 | [AWS-Interview-Questions.md](./AWS/AWS-Interview-Questions.md) | [Priority Guide](./AWS/00%20-%20Priority%20Guide/README.md) |
-| 9 | **Azure (Cloud & Deployment)** | 24 | [Azure-Interview-Questions.md](./Azure/Azure-Interview-Questions.md) | [Priority Guide](./Azure/00%20-%20Priority%20Guide/README.md) |
+| 8 | **AWS (Cloud & Deployment)** | 24 | [AWS-Interview-Questions.md](./DevOps-Cloud/AWS/AWS-Interview-Questions.md) | [Priority Guide](./DevOps-Cloud/AWS/00%20-%20Priority%20Guide/README.md) |
+| 9 | **Azure (Cloud & Deployment)** | 24 | [Azure-Interview-Questions.md](./DevOps-Cloud/Azure/Azure-Interview-Questions.md) | [Priority Guide](./DevOps-Cloud/Azure/00%20-%20Priority%20Guide/README.md) |
 | 10 | **AI & GenAI (LLMs, RAG, Agents)** | 42 | [AI-Interview-Questions.md](./AI/AI-Interview-Questions.md) | [Priority Guide](./AI/00%20-%20Priority%20Guide/README.md) |
 | 11 | **TypeScript (Full-Stack)** | 24 | [TypeScript-Interview-Questions.md](./TypeScript/TypeScript-Interview-Questions.md) | [Priority Guide](./TypeScript/00%20-%20Priority%20Guide/README.md) |
 | 12 | **System Design (HLD + LLD)** | 24 | [System-Design-Interview-Questions.md](./System-Design/System-Design-Interview-Questions.md) | [Priority Guide](./System-Design/00%20-%20Priority%20Guide/README.md) |
@@ -51,7 +51,7 @@ flowchart LR
   - [JavaScript Logic & Coding Problems](./FullStack-Scenario-Logic/Answers/05%20-%20JavaScript%20Logic%20and%20Coding%20Problems)
 - **TypeScript:** [TypeScript-Interview-Questions.md](./TypeScript/TypeScript-Interview-Questions.md) (Fundamentals & Narrowing → Generics & Utility Types → Express, React & Zod)
 - **DSA (All Patterns):** [DSA-Interview-Questions.md](./DSA/DSA-Interview-Questions.md) ([Pattern Cheat Sheet](./DSA/01%20-%20Pattern%20Recognition%20Cheat%20Sheet.md) · Arrays/Sliding Window → Stack/LL/LRU → Binary Search/Backtracking → Trees/Heaps/Tries → Graphs/DP)
-- **Git & GitHub:** [Git-GitHub Index](./Git-GitHub/Git-GitHub-Interview-Questions.md) (Fundamentals → Branching/Rebasing → Undoing Changes → PR Workflows)
+- **Git & GitHub:** [Git-GitHub Index](./DevOps-Cloud/Git-GitHub/Git-GitHub-Interview-Questions.md) (Fundamentals → Branching/Rebasing → Undoing Changes → PR Workflows)
 
 ### Phase 2: Backend Core — Node.js & Express.js (Days 6–14)
 - **Fundamentals & HTTP:**
@@ -79,9 +79,9 @@ flowchart LR
 
 ### Phase 4: Caching, Containers & Architecture (Days 25–30)
 - **Redis:** [Redis-Interview-Questions.md](./Redis/Redis-Interview-Questions.md) (Data Types → Caching Patterns → Pub/Sub, Streams & BullMQ → Clustering)
-- **Docker:** [Docker-Interview-Questions.md](./Docker/Docker-Interview-Questions.md) (Images/Layers → Multi-Stage Node.js Builds → Compose → Non-root & Debugging)
-- **AWS:** [AWS-Interview-Questions.md](./AWS/AWS-Interview-Questions.md) (IAM & VPC → S3, EC2, ALB & RDS → SQS/SNS, Secrets & CI/CD → Production Debugging)
-- **Azure:** [Azure-Interview-Questions.md](./Azure/Azure-Interview-Questions.md) (Entra ID & VNet → Blob, App Service, SQL & Cosmos DB → Service Bus, Key Vault & CI/CD → Slots & Debugging)
+- **Docker:** [Docker-Interview-Questions.md](./DevOps-Cloud/Docker/Docker-Interview-Questions.md) (Images/Layers → Multi-Stage Node.js Builds → Compose → Non-root & Debugging)
+- **AWS:** [AWS-Interview-Questions.md](./DevOps-Cloud/AWS/AWS-Interview-Questions.md) (IAM & VPC → S3, EC2, ALB & RDS → SQS/SNS, Secrets & CI/CD → Production Debugging)
+- **Azure:** [Azure-Interview-Questions.md](./DevOps-Cloud/Azure/Azure-Interview-Questions.md) (Entra ID & VNet → Blob, App Service, SQL & Cosmos DB → Service Bus, Key Vault & CI/CD → Slots & Debugging)
 - **AI & GenAI:** [AI-Interview-Questions.md](./AI/AI-Interview-Questions.md) (LLMs, Streaming & Tool Calling → LangChain.js & Vector DBs → Advanced RAG → LangGraph & MCP Agents → Production AI)
 - **Architecture, Performance & Production:**
   - [Microservices Architecture](./Node/Answers/14%20-%20Microservices%20Architecture)
@@ -106,7 +106,7 @@ Har module ke sirf **`HIGH - Must Prepare.md`** + **Full-Stack Scenarios** cover
 - **Day 1–2:** Node & Express High-Priority + [Frontend HIGH (React + Next.js)](./Frontend/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + Core JS + Output Questions + [TypeScript HIGH](./TypeScript/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
 - **Day 3:** [SQL HIGH](./SQL/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
 - **Day 4:** [MongoDB HIGH](./MongoDB/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
-- **Day 5:** [Redis HIGH](./Redis/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Docker HIGH](./Docker/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Git HIGH](./Git-GitHub/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [AWS HIGH](./AWS/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Azure HIGH](./Azure/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
+- **Day 5:** [Redis HIGH](./Redis/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Docker HIGH](./DevOps-Cloud/Docker/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Git HIGH](./DevOps-Cloud/Git-GitHub/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [AWS HIGH](./DevOps-Cloud/AWS/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Azure HIGH](./DevOps-Cloud/Azure/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
 - **Day 6–7:** [FullStack-Scenario-Logic HIGH](./FullStack-Scenario-Logic/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [AI HIGH](./AI/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [System Design HIGH](./System-Design/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [DSA HIGH](./DSA/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [English Communication HIGH](./English-Communication/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + Project-Based Questions
 
 ---
