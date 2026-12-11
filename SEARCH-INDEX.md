@@ -2,7 +2,7 @@
 
 > **GitHub Tip:** Press `Ctrl + F` (or `Cmd + F`) on this page, OR click GitHub's **Outline (☰)** icon at the top-left of this file to jump to any **Module** or **Category**.
 
-## Frontend (165 Q&As)
+## Frontend (171 Q&As)
 
 ### 01 - JavaScript
 - [JS01 - What is Event Loop](./Frontend/Answers/01%20-%20JavaScript/JS01%20-%20What%20is%20Event%20Loop.md)
@@ -126,6 +126,14 @@
 - [RN06 - Concurrent Rendering, Automatic Batching and Transitions](./Frontend/Answers/02%20-%20React.js/New%20React/RN06%20-%20Concurrent%20Rendering%2C%20Automatic%20Batching%20and%20Transitions.md)
 - [RN07 - Modern React Hooks (useId, useSyncExternalStore) and Error Handling](./Frontend/Answers/02%20-%20React.js/New%20React/RN07%20-%20Modern%20React%20Hooks%20(useId%2C%20useSyncExternalStore)%20and%20Error%20Handling.md)
 - [RN08 - React 19 Breaking Changes and Removed APIs (Migration Guide)](./Frontend/Answers/02%20-%20React.js/New%20React/RN08%20-%20React%2019%20Breaking%20Changes%20and%20Removed%20APIs%20(Migration%20Guide).md)
+
+#### React Router
+- [RR01 - BrowserRouter vs HashRouter vs MemoryRouter](./Frontend/Answers/02%20-%20React.js/React%20Router/RR01%20-%20BrowserRouter%20vs%20HashRouter%20vs%20MemoryRouter.md)
+- [RR02 - Routes, Route, Navigate and 404 Wildcard](./Frontend/Answers/02%20-%20React.js/React%20Router/RR02%20-%20Routes%2C%20Route%2C%20Navigate%20and%20404%20Wildcard.md)
+- [RR03 - Dynamic Routes, useParams and useSearchParams](./Frontend/Answers/02%20-%20React.js/React%20Router/RR03%20-%20Dynamic%20Routes%2C%20useParams%20and%20useSearchParams.md)
+- [RR04 - Nested Routes, Outlet and NavLink](./Frontend/Answers/02%20-%20React.js/React%20Router/RR04%20-%20Nested%20Routes%2C%20Outlet%20and%20NavLink.md)
+- [RR05 - Protected Routes and Role-Based Routing](./Frontend/Answers/02%20-%20React.js/React%20Router/RR05%20-%20Protected%20Routes%20and%20Role-Based%20Routing.md)
+- [RR06 - useLocation, Route State and Lazy-Loaded Routes](./Frontend/Answers/02%20-%20React.js/React%20Router/RR06%20-%20useLocation%2C%20Route%20State%20and%20Lazy-Loaded%20Routes.md)
 
 ### 03 - Next.js
 - [NX01 - What is Next.js and Why Use It Over Plain React (CRA or Vite)](./Frontend/Answers/03%20-%20Next.js/NX01%20-%20What%20is%20Next.js%20and%20Why%20Use%20It%20Over%20Plain%20React%20(CRA%20or%20Vite).md)

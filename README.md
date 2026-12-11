@@ -1,7 +1,7 @@
 # Complete Interview Preparation — Master Roadmap
 
 > **Target Role:** Backend / MERN / Full-Stack Developer (**0 – 5 Years Experience**)  
-> **Total Content:** **862 Q&A Files** across **15 Modules** (every answer includes Simple Interview Answer, Key Points, Examples, and Hindi Summary).
+> **Total Content:** **868 Q&A Files** across **15 Modules** (every answer includes Simple Interview Answer, Key Points, Examples, and Hindi Summary).
 
 ---
 
@@ -29,7 +29,7 @@ Open [SEARCH-INDEX.md](./SEARCH-INDEX.md) on GitHub and press `Ctrl + F` (or `Cm
 | 12 | **System Design (HLD + LLD)** | 24 | [System-Design-Interview-Questions.md](./System-Design/System-Design-Interview-Questions.md) | [Priority Guide](./System-Design/00%20-%20Priority%20Guide/README.md) |
 | 13 | **DSA (All Patterns in JS/TS)** | 45 | [DSA-Interview-Questions.md](./DSA/DSA-Interview-Questions.md) | [Priority Guide](./DSA/00%20-%20Priority%20Guide/README.md) |
 | 14 | **English Communication & HR** | 24 | [English-Communication-Interview-Questions.md](./English-Communication/English-Communication-Interview-Questions.md) | [Priority Guide](./English-Communication/00%20-%20Priority%20Guide/README.md) |
-| 15 | **Frontend (JS, React, Next.js, Redux, HTML/CSS)** | 118 | [Frontend-Interview-Questions.md](./Frontend/Frontend-Interview-Questions.md) | [Priority Guide](./Frontend/00%20-%20Priority%20Guide/README.md) |
+| 15 | **Frontend (JS, React, Next.js, Redux, HTML/CSS)** | 165 | [Frontend-Interview-Questions.md](./Frontend/Frontend-Interview-Questions.md) | [Priority Guide](./Frontend/00%20-%20Priority%20Guide/README.md) |
 
 ---
 
@@ -44,7 +44,7 @@ flowchart LR
 ```
 
 ### Phase 1: Core Language & Version Control (Days 1–5)
-- **Frontend (JS, React, Next.js, Redux, HTML & CSS):** [Frontend-Interview-Questions.md](./Frontend/Frontend-Interview-Questions.md) (118 Q&As: JS Core → React Fundamentals & Hooks → Practical Scenarios → Redux/RTK → HTML/CSS → Next.js App Router)
+- **Frontend (JS, React, Next.js, Redux, HTML & CSS):** [Frontend-Interview-Questions.md](./Frontend/Frontend-Interview-Questions.md) (171 Q&As: JS Core & 39 JS Practical → React Core, Hooks & New React 18/19 → Next.js App Router → Practical Scenarios → Redux/RTK → HTML/CSS)
 - **Core JavaScript & Coding:**
   - [Core JavaScript](./Node/Answers/18%20-%20Core%20JavaScript) (Closures, `this`, Prototypes, Event Loop)
   - [Output and Coding Practice](./Node/Answers/19%20-%20Output%20and%20Coding%20Practice)
@@ -111,9 +111,7 @@ Har module ke sirf **`HIGH - Must Prepare.md`** + **Full-Stack Scenarios** cover
 
 ---
 
-## 🎯 External Add-Ons (If Targeting 5+ YOE or Full-Stack React)
-Is repo ke bahar yeh topics alag se prepare karein agar aapka target **Senior/Lead (5+ YOE)** ya **Frontend-heavy Full-Stack** role hai:
-- **Frontend:** React Hooks, Rendering Optimization, Next.js SSR/RSC, State Management
-- **System Design (HLD/LLD):** Capacity Estimation, Consistent Hashing, Distributed Rate Limiter, URL Shortener, Payment Ledger, SOLID & Design Patterns
-- **Messaging & Cloud:** Apache Kafka (Partitions, Consumer Groups, DLQ), Kubernetes (Pods, HPA, Ingress), Deep Infrastructure-as-Code (Terraform)
-- **DSA:** Medium/Hard Problems (Trees, Graphs, Dynamic Programming, Sliding Window)
+## 🎯 Optional Add-Ons (If Targeting 5+ YOE Staff/Platform Roles)
+Is repo ke bahar yeh infra-heavy topics alag se prepare karein agar aapka target **Staff / Platform / DevOps-heavy (5+ YOE)** role hai:
+- **Messaging & Streaming:** Apache Kafka (Partitions, Consumer Groups, Exactly-Once, DLQ)
+- **Container Orchestration & IaC:** Kubernetes (Pods, HPA, Ingress, Helm) & Terraform
