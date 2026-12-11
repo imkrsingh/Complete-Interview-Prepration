@@ -10,6 +10,7 @@
 
 **Key Points:**
 - Arrow functions do **not** have their own `this`—they inherit `this` from their outer lexical scope.
+- **Polyfills:** A polyfill is a piece of code (usually JS) that implements a modern feature/method (like `Function.prototype.bind` or `Array.prototype.map`) in older environments that don't support it natively.
 
 **Example:**
 ```js
@@ -22,7 +23,15 @@ greet.call(user, "Delhi", "SDE");       // runs immediately, args one by one
 greet.apply(user, ["Delhi", "SDE"]);    // runs immediately, args as array
 const bound = greet.bind(user, "Delhi"); // returns new function
 bound("SDE");
+
+// Polyfill for Function.prototype.bind
+Function.prototype.myBind = function (context, ...presetArgs) {
+  const fn = this;
+  return function (...laterArgs) {
+    return fn.apply(context, [...presetArgs, ...laterArgs]);
+  };
+};
 ```
 
 **Hindi Summary:**
-`this` us object ko refer karta hai jo function ko call kar raha hai. `call()`, `apply()`, aur `bind()` se hum `this` ki value control karte hain (`call` = ek-ek arg, `apply` = array args, `bind` = naya function return karta hai).
+`this` us object ko refer karta hai jo function ko call kar raha hai. `call()`, `apply()`, aur `bind()` se hum `this` ki value control karte hain (`call` = ek-ek arg, `apply` = array args, `bind` = naya function return karta hai). **Polyfill** purane browsers mein modern JS methods (jaise `bind`, `map`) ki fallback implementation dene ke liye likha jaata hai.

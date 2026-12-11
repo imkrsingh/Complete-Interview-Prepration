@@ -11,7 +11,7 @@
 **Key Points:**
 - **No more `forwardRef` boilerplate:** `function MyInput({ placeholder, ref }) { return <input ref={ref} placeholder={placeholder} />; }`
 - **Ref Cleanup:** `ref={(node) => { /* setup */ return () => { /* cleanup */ }; }}`
-- **New Hooks:** `useActionState`, `useFormStatus`, `useOptimistic`, and the `use()` API (covered in `HK09`).
+- **New Hooks:** `useActionState`, `useFormStatus`, `useOptimistic`, and the `use()` API (covered in `RN02`).
 
 **Example:**
 ```jsx

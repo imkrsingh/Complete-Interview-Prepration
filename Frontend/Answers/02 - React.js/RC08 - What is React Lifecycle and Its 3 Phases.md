@@ -17,7 +17,7 @@ useEffect(() => {
   console.log("Component mounted");
 }, []);
 
-// 2. Updating — runs when state or props change:
+// 2. Updating — runs on initial mount AND whenever `state` changes:
 useEffect(() => {
   console.log("State changed:", state);
 }, [state]);

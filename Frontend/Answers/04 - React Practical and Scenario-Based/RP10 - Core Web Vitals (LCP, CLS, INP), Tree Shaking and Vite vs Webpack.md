@@ -19,5 +19,5 @@ INP (< 200ms)-> Responsiveness (code splitting, debounce, no long JS tasks)
 ```
 
 **Hindi Summary:**
-Core Web Vitals: **LCP** (main content load speed), **CLS** (page jump na ho â€” image width/height set karein), aur **INP** (click/input responsiveness). **Tree Shaking** unused code hatata hai, aur **Vite** native ESM ki wajah se Webpack se bahut fast hai.
+Core Web Vitals: **LCP** (main content load speed), **CLS** (page jump na ho — image width/height set karein), aur **INP** (click/input responsiveness). **Tree Shaking** unused code hatata hai, aur **Vite** native ESM ki wajah se Webpack se bahut fast hai.
 

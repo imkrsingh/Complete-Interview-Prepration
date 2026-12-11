@@ -7,7 +7,7 @@ An **Access Token** is a short-lived credential (e.g., 5–15 minutes) sent with
 - **Access Token:** Short-lived, sent in the `Authorization` header (or `HttpOnly` cookie) on every protected API call; limits damage if leaked.
 - **Refresh Token:** Long-lived, ideally stored in an `HttpOnly`, `Secure` cookie and sent only to `/auth/refresh`; can be revoked on the server and keeps users logged in seamlessly.
 - **Reactive Expiry Detection (`401`):** An Axios/fetch interceptor catches `401 Unauthorized`, calls `/auth/refresh`, and retries the original failed request.
-- **Proactive Expiry Detection (JWT `exp`):** Decode the base64 payload (`atob(token.split(".")[1])`) and check `payload.exp * 1000 < Date.now()`.
+- **Proactive Expiry Detection (JWT `exp`):** Decode the base64url payload (normalize `-`/`_` to `+`/`/` before `atob(...)`) and check `payload.exp * 1000 < Date.now()`.
 - **HttpOnly Cookie Caveat:** If the access token is in an `HttpOnly` cookie, JavaScript cannot read it, so the frontend relies on `401` responses or an `expiresAt` timestamp returned at login.
 
 **Example:**
@@ -15,7 +15,8 @@ An **Access Token** is a short-lived credential (e.g., 5–15 minutes) sent with
 // 1. Proactive check (when access token is accessible in memory/JS)
 function isTokenExpired(token) {
   if (!token) return true;
-  const payload = JSON.parse(atob(token.split(".")[1]));
+  const base64 = token.split(".")[1].replace(/-/g, "+").replace(/_/g, "/");
+  const payload = JSON.parse(atob(base64));
   return payload.exp * 1000 < Date.now();
 }
 

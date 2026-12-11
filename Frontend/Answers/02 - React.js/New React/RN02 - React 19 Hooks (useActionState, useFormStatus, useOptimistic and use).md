@@ -15,7 +15,7 @@ React 19 introduced new hooks/APIs specifically designed for **forms, async acti
 
 **Example:**
 ```jsx
-import { useActionState, useOptimistic } from "react";
+import { useActionState } from "react";
 import { useFormStatus } from "react-dom";
 
 function SubmitButton() {
@@ -31,7 +31,7 @@ function ProfileForm({ saveName }) {
 
   return (
     <form action={submitAction}>
-      <input name="name" required />
+      <input name="name" disabled={isPending} required />
       <SubmitButton />
       {error && <p>{error}</p>}
     </form>
