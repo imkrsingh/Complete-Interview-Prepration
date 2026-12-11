@@ -2,7 +2,7 @@
 
 > **GitHub Tip:** Press `Ctrl + F` (or `Cmd + F`) on this page, OR click GitHub's **Outline (☰)** icon at the top-left of this file to jump to any **Module** or **Category**.
 
-## Frontend (118 Q&As)
+## Frontend (126 Q&As)
 
 ### 01 - JavaScript
 - [JS01 - What is Event Loop](./Frontend/Answers/01%20-%20JavaScript/JS01%20-%20What%20is%20Event%20Loop.md)
@@ -75,6 +75,16 @@
 - [HK06 - What is useReducer and When-Why to Use It](./Frontend/Answers/02%20-%20React.js/Hooks/HK06%20-%20What%20is%20useReducer%20and%20When-Why%20to%20Use%20It.md)
 - [HK07 - useMemo vs useCallback (with Real-World Examples)](./Frontend/Answers/02%20-%20React.js/Hooks/HK07%20-%20useMemo%20vs%20useCallback%20(with%20Real-World%20Examples).md)
 - [HK08 - What is Custom Hook, Why Use It and Examples](./Frontend/Answers/02%20-%20React.js/Hooks/HK08%20-%20What%20is%20Custom%20Hook%2C%20Why%20Use%20It%20and%20Examples.md)
+
+#### New React
+- [RN01 - React 19 New Features (ref as Prop, Metadata, Actions & React Compiler)](./Frontend/Answers/02%20-%20React.js/New%20React/RN01%20-%20React%2019%20New%20Features%20(ref%20as%20Prop%2C%20Metadata%2C%20Actions%20%26%20React%20Compiler).md)
+- [RN02 - React 19 Hooks (useActionState, useFormStatus, useOptimistic and use)](./Frontend/Answers/02%20-%20React.js/New%20React/RN02%20-%20React%2019%20Hooks%20(useActionState%2C%20useFormStatus%2C%20useOptimistic%20and%20use).md)
+- [RN03 - React Compiler and Automatic Memoization (React 19)](./Frontend/Answers/02%20-%20React.js/New%20React/RN03%20-%20React%20Compiler%20and%20Automatic%20Memoization%20(React%2019).md)
+- [RN04 - React 19 Actions, Ref Cleanup & Asset Loading (preload, preinit)](./Frontend/Answers/02%20-%20React.js/New%20React/RN04%20-%20React%2019%20Actions%2C%20Ref%20Cleanup%20%26%20Asset%20Loading%20(preload%2C%20preinit).md)
+- [RN05 - React Server Components (RSC) and Server Actions (use client, use server)](./Frontend/Answers/02%20-%20React.js/New%20React/RN05%20-%20React%20Server%20Components%20(RSC)%20and%20Server%20Actions%20(use%20client%2C%20use%20server).md)
+- [RN06 - Concurrent Rendering, Automatic Batching and Transitions](./Frontend/Answers/02%20-%20React.js/New%20React/RN06%20-%20Concurrent%20Rendering%2C%20Automatic%20Batching%20and%20Transitions.md)
+- [RN07 - Modern React Hooks (useId, useSyncExternalStore) and Error Handling](./Frontend/Answers/02%20-%20React.js/New%20React/RN07%20-%20Modern%20React%20Hooks%20(useId%2C%20useSyncExternalStore)%20and%20Error%20Handling.md)
+- [RN08 - React 19 Breaking Changes and Removed APIs (Migration Guide)](./Frontend/Answers/02%20-%20React.js/New%20React/RN08%20-%20React%2019%20Breaking%20Changes%20and%20Removed%20APIs%20(Migration%20Guide).md)
 
 ### 03 - Next.js
 - [NX01 - What is Next.js and Why Use It Over Plain React (CRA or Vite)](./Frontend/Answers/03%20-%20Next.js/NX01%20-%20What%20is%20Next.js%20and%20Why%20Use%20It%20Over%20Plain%20React%20(CRA%20or%20Vite).md)
