@@ -2,7 +2,7 @@
 
 > **GitHub Tip:** Press `Ctrl + F` (or `Cmd + F`) on this page, OR click GitHub's **Outline (☰)** icon at the top-left of this file to jump to any **Module** or **Category**.
 
-## Frontend (126 Q&As)
+## Frontend (141 Q&As)
 
 ### 01 - JavaScript
 - [JS01 - What is Event Loop](./Frontend/Answers/01%20-%20JavaScript/JS01%20-%20What%20is%20Event%20Loop.md)
@@ -41,6 +41,23 @@
 - [JS34 - String Methods (slice, split, trim)](./Frontend/Answers/01%20-%20JavaScript/JS34%20-%20String%20Methods%20(slice%2C%20split%2C%20trim).md)
 - [JS35 - What is IIFE (Immediately Invoked Function Expression)](./Frontend/Answers/01%20-%20JavaScript/JS35%20-%20What%20is%20IIFE%20(Immediately%20Invoked%20Function%20Expression).md)
 - [JS36 - What are Events in JavaScript](./Frontend/Answers/01%20-%20JavaScript/JS36%20-%20What%20are%20Events%20in%20JavaScript.md)
+
+#### JS Practical
+- [JP01 - Find Min and Max in Array](./Frontend/Answers/01%20-%20JavaScript/JS%20Practical/JP01%20-%20Find%20Min%20and%20Max%20in%20Array.md)
+- [JP02 - Remove Duplicates from Array](./Frontend/Answers/01%20-%20JavaScript/JS%20Practical/JP02%20-%20Remove%20Duplicates%20from%20Array.md)
+- [JP03 - Find Most Frequent Element in Array](./Frontend/Answers/01%20-%20JavaScript/JS%20Practical/JP03%20-%20Find%20Most%20Frequent%20Element%20in%20Array.md)
+- [JP04 - Find Duplicate Elements in Array](./Frontend/Answers/01%20-%20JavaScript/JS%20Practical/JP04%20-%20Find%20Duplicate%20Elements%20in%20Array.md)
+- [JP05 - Find Second Highest Number in Array](./Frontend/Answers/01%20-%20JavaScript/JS%20Practical/JP05%20-%20Find%20Second%20Highest%20Number%20in%20Array.md)
+- [JP06 - Reverse a String](./Frontend/Answers/01%20-%20JavaScript/JS%20Practical/JP06%20-%20Reverse%20a%20String.md)
+- [JP07 - Count Vowels in String](./Frontend/Answers/01%20-%20JavaScript/JS%20Practical/JP07%20-%20Count%20Vowels%20in%20String.md)
+- [JP08 - Find Missing Number in Sorted Array](./Frontend/Answers/01%20-%20JavaScript/JS%20Practical/JP08%20-%20Find%20Missing%20Number%20in%20Sorted%20Array.md)
+- [JP09 - Frequency Count in Array](./Frontend/Answers/01%20-%20JavaScript/JS%20Practical/JP09%20-%20Frequency%20Count%20in%20Array.md)
+- [JP10 - Swap Two Numbers Using Temp Variable](./Frontend/Answers/01%20-%20JavaScript/JS%20Practical/JP10%20-%20Swap%20Two%20Numbers%20Using%20Temp%20Variable.md)
+- [JP11 - Factorial of a Number](./Frontend/Answers/01%20-%20JavaScript/JS%20Practical/JP11%20-%20Factorial%20of%20a%20Number.md)
+- [JP12 - Swap Two Variables Without Third Variable](./Frontend/Answers/01%20-%20JavaScript/JS%20Practical/JP12%20-%20Swap%20Two%20Variables%20Without%20Third%20Variable.md)
+- [JP13 - Leap Year Program](./Frontend/Answers/01%20-%20JavaScript/JS%20Practical/JP13%20-%20Leap%20Year%20Program.md)
+- [JP14 - Debounce Function Implementation](./Frontend/Answers/01%20-%20JavaScript/JS%20Practical/JP14%20-%20Debounce%20Function%20Implementation.md)
+- [JP15 - Throttle Function Implementation](./Frontend/Answers/01%20-%20JavaScript/JS%20Practical/JP15%20-%20Throttle%20Function%20Implementation.md)
 
 ### 02 - React.js
 - [RC01 - What is React and Why Use React](./Frontend/Answers/02%20-%20React.js/RC01%20-%20What%20is%20React%20and%20Why%20Use%20React.md)
@@ -114,7 +131,7 @@
 - [RP03 - If API is slow, what will you do](./Frontend/Answers/04%20-%20React%20Practical%20and%20Scenario-Based/RP03%20-%20If%20API%20is%20slow%2C%20what%20will%20you%20do.md)
 - [RP04 - What is Virtualization in React](./Frontend/Answers/04%20-%20React%20Practical%20and%20Scenario-Based/RP04%20-%20What%20is%20Virtualization%20in%20React.md)
 - [RP05 - Access Token vs Refresh Token and Expiry Detection in Frontend](./Frontend/Answers/04%20-%20React%20Practical%20and%20Scenario-Based/RP05%20-%20Access%20Token%20vs%20Refresh%20Token%20and%20Expiry%20Detection%20in%20Frontend.md)
-- [RP06 - Why don't we send email and password in GET API](./Frontend/Answers/04%20-%20React%20Practical%20and%20Scenario-Based/RP06%20-%20Why%20don%27t%20we%20send%20email%20and%20password%20in%20GET%20API.md)
+- [RP06 - Why don't we send email and password in GET API](./Frontend/Answers/04%20-%20React%20Practical%20and%20Scenario-Based/RP06%20-%20Why%20don't%20we%20send%20email%20and%20password%20in%20GET%20API.md)
 - [RP07 - What are HTML Entities](./Frontend/Answers/04%20-%20React%20Practical%20and%20Scenario-Based/RP07%20-%20What%20are%20HTML%20Entities.md)
 - [RP08 - What is Hydration in React and State Hydration](./Frontend/Answers/04%20-%20React%20Practical%20and%20Scenario-Based/RP08%20-%20What%20is%20Hydration%20in%20React%20and%20State%20Hydration.md)
 - [RP09 - React 18-19 Concurrent Features (useTransition, useDeferredValue) and TanStack Query](./Frontend/Answers/04%20-%20React%20Practical%20and%20Scenario-Based/RP09%20-%20React%2018-19%20Concurrent%20Features%20(useTransition%2C%20useDeferredValue)%20and%20TanStack%20Query.md)
