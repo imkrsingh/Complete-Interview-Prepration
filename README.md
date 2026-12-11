@@ -1,7 +1,7 @@
 # Complete Interview Preparation — Master Roadmap
 
 > **Target Role:** Backend / MERN / Full-Stack Developer (**0 – 5 Years Experience**)  
-> **Total Content:** **868 Q&A Files** across **15 Modules** (every answer includes Simple Interview Answer, Key Points, Examples, and Hindi Summary).
+> **Total Content:** **896 Q&A Files** across **17 Modules** (every answer includes Simple Interview Answer, Key Points, Examples, and Hindi Summary).
 
 ---
 
@@ -30,6 +30,8 @@ Open [SEARCH-INDEX.md](./SEARCH-INDEX.md) on GitHub and press `Ctrl + F` (or `Cm
 | 13 | **DSA (All Patterns in JS/TS)** | 45 | [DSA-Interview-Questions.md](./DSA/DSA-Interview-Questions.md) | [Priority Guide](./DSA/00%20-%20Priority%20Guide/README.md) |
 | 14 | **English Communication & HR** | 24 | [English-Communication-Interview-Questions.md](./English-Communication/English-Communication-Interview-Questions.md) | [Priority Guide](./English-Communication/00%20-%20Priority%20Guide/README.md) |
 | 15 | **Frontend (JS, React, Next.js, Redux, HTML/CSS)** | 165 | [Frontend-Interview-Questions.md](./Frontend/Frontend-Interview-Questions.md) | [Priority Guide](./Frontend/00%20-%20Priority%20Guide/README.md) |
+| 16 | **GraphQL (Backend APIs)** | 12 | [GraphQL-Interview-Questions.md](./Backend/GraphQL/GraphQL-Interview-Questions.md) | [Priority Guide](./Backend/GraphQL/00%20-%20Priority%20Guide/README.md) |
+| 17 | **Advance DevOps (K8s, Terraform, Nginx)** | 16 | [Advance-DevOps-Interview-Questions.md](./DevOps-Cloud/Advance-DevOps/Advance-DevOps-Interview-Questions.md) | [Priority Guide](./DevOps-Cloud/Advance-DevOps/00%20-%20Priority%20Guide/README.md) |
 
 ---
 
