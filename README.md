@@ -1,7 +1,7 @@
 # Complete Interview Preparation — Master Roadmap
 
 > **Target Role:** Backend / MERN / Full-Stack Developer (**0 – 5 Years Experience**)  
-> **Total Content:** **697 Q&A Files** across **14 Modules** (every answer includes Simple Interview Answer, Key Points, Examples, and Hindi Summary).
+> **Total Content:** **815 Q&A Files** across **15 Modules** (every answer includes Simple Interview Answer, Key Points, Examples, and Hindi Summary).
 
 ---
 
@@ -29,6 +29,7 @@ Open [SEARCH-INDEX.md](./SEARCH-INDEX.md) on GitHub and press `Ctrl + F` (or `Cm
 | 12 | **System Design (HLD + LLD)** | 24 | [System-Design-Interview-Questions.md](./System-Design/System-Design-Interview-Questions.md) | [Priority Guide](./System-Design/00%20-%20Priority%20Guide/README.md) |
 | 13 | **DSA (All Patterns in JS/TS)** | 45 | [DSA-Interview-Questions.md](./DSA/DSA-Interview-Questions.md) | [Priority Guide](./DSA/00%20-%20Priority%20Guide/README.md) |
 | 14 | **English Communication & HR** | 24 | [English-Communication-Interview-Questions.md](./English-Communication/English-Communication-Interview-Questions.md) | [Priority Guide](./English-Communication/00%20-%20Priority%20Guide/README.md) |
+| 15 | **Frontend (JS, React, Next.js, Redux, HTML/CSS)** | 118 | [Frontend-Interview-Questions.md](./Frontend/Frontend-Interview-Questions.md) | [Priority Guide](./Frontend/00%20-%20Priority%20Guide/README.md) |
 
 ---
 
@@ -43,6 +44,7 @@ flowchart LR
 ```
 
 ### Phase 1: Core Language & Version Control (Days 1–5)
+- **Frontend (JS, React, Next.js, Redux, HTML & CSS):** [Frontend-Interview-Questions.md](./Frontend/Frontend-Interview-Questions.md) (118 Q&As: JS Core → React Fundamentals & Hooks → Practical Scenarios → Redux/RTK → HTML/CSS → Next.js App Router)
 - **Core JavaScript & Coding:**
   - [Core JavaScript](./Node/Answers/18%20-%20Core%20JavaScript) (Closures, `this`, Prototypes, Event Loop)
   - [Output and Coding Practice](./Node/Answers/19%20-%20Output%20and%20Coding%20Practice)
@@ -101,7 +103,7 @@ flowchart LR
 
 ### 🔥 7-Day Crash Revision (Interview Next Week)
 Har module ke sirf **`HIGH - Must Prepare.md`** + **Full-Stack Scenarios** cover karein:
-- **Day 1–2:** Node & Express High-Priority + Core JS + Output Questions + [TypeScript HIGH](./TypeScript/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
+- **Day 1–2:** Node & Express High-Priority + [Frontend HIGH (React + Next.js)](./Frontend/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + Core JS + Output Questions + [TypeScript HIGH](./TypeScript/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
 - **Day 3:** [SQL HIGH](./SQL/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
 - **Day 4:** [MongoDB HIGH](./MongoDB/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
 - **Day 5:** [Redis HIGH](./Redis/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Docker HIGH](./Docker/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Git HIGH](./Git-GitHub/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [AWS HIGH](./AWS/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md) + [Azure HIGH](./Azure/00%20-%20Priority%20Guide/HIGH%20-%20Must%20Prepare.md)
