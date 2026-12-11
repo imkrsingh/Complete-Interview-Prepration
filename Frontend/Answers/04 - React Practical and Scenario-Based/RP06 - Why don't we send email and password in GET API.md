@@ -1,4 +1,4 @@
-# RP06. Why do we send email and password in GET API?
+# RP06. Why don't we send email and password in GET API?
 
 **Interview Answer (Simple):**
 We should **NEVER** send email and password in a `GET` request; login credentials must always be sent in a `POST` request body over HTTPS. In a `GET` request, parameters are appended to the URL query string, which gets exposed in browser history, server access logs, proxy logs, and `Referer` headers. `POST` places credentials inside the encrypted request body, keeping them hidden from URLs and caches.
