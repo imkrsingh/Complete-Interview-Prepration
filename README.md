@@ -7,7 +7,8 @@
 
 ## 🔍 Search Any Topic Instantly
 
-Open [SEARCH-INDEX.md](./SEARCH-INDEX.md) on GitHub and press `Ctrl + F` (or `Cmd + F`) — type any keyword (`bullmq`, `cluster`, `mvcc`, `presigned`, `502`) to jump straight to the answer, or use the **Outline (☰)** icon to jump to any Module/Category. *(Tip: Press `t` anywhere in the GitHub repo to search files directly.)*
+- **Instant Search:** Open [SEARCH-INDEX.md](./SEARCH-INDEX.md) on GitHub and press `Ctrl + F` (or `Cmd + F`) — type any keyword (`bullmq`, `cluster`, `mvcc`, `presigned`, `502`) to jump straight to the answer, or use the **Outline (☰)** icon to jump to any Module/Category. *(Tip: Press `t` anywhere in the GitHub repo to search files directly.)*
+- **⚡ Last-Minute Revision Cheat Sheets (All 17 Modules):** Open [Cheat-Sheets/README.md](./Cheat-Sheets/README.md) for 1-page rapid revision shortcuts before any interview!
 
 ---
 
