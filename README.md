@@ -1,14 +1,14 @@
 # Complete Interview Preparation — Master Roadmap
 
 > **Target Role:** Backend / MERN / Full-Stack Developer (**0 – 5 Years Experience**)  
-> **Total Content:** **896 Q&A Files** across **17 Modules** (every answer includes Simple Interview Answer, Key Points, Examples, and Hindi Summary).
+> **Total Content:** **972 Q&A Files** across **18 Modules** (every answer includes Simple Interview Answer, Key Points, Examples, and Hindi Summary).
 
 ---
 
 ## 🔍 Search Any Topic Instantly
 
 - **Instant Search:** Open [SEARCH-INDEX.md](./SEARCH-INDEX.md) on GitHub and press `Ctrl + F` (or `Cmd + F`) — type any keyword (`bullmq`, `cluster`, `mvcc`, `presigned`, `502`) to jump straight to the answer, or use the **Outline (☰)** icon to jump to any Module/Category. *(Tip: Press `t` anywhere in the GitHub repo to search files directly.)*
-- **⚡ Last-Minute Revision Cheat Sheets (All 17 Modules):** Open [Cheat-Sheets/README.md](./Cheat-Sheets/README.md) for 1-page rapid revision shortcuts before any interview!
+- **⚡ Last-Minute Revision Cheat Sheets (All 18 Modules):** Open [Cheat-Sheets/README.md](./Cheat-Sheets/README.md) for 1-page rapid revision shortcuts before any interview!
 
 ---
 
@@ -33,6 +33,7 @@
 | 15 | **Frontend (JS, React, Next.js, Redux, HTML/CSS)** | 165 | [Frontend-Interview-Questions.md](./Frontend/Frontend-Interview-Questions.md) | [Priority Guide](./Frontend/00%20-%20Priority%20Guide/README.md) |
 | 16 | **GraphQL (Backend APIs)** | 12 | [GraphQL-Interview-Questions.md](./Backend/GraphQL/GraphQL-Interview-Questions.md) | [Priority Guide](./Backend/GraphQL/00%20-%20Priority%20Guide/README.md) |
 | 17 | **Advance DevOps (K8s, Terraform, Nginx)** | 16 | [Advance-DevOps-Interview-Questions.md](./DevOps-Cloud/Advance-DevOps/Advance-DevOps-Interview-Questions.md) | [Priority Guide](./DevOps-Cloud/Advance-DevOps/00%20-%20Priority%20Guide/README.md) |
+| 18 | **Python (A-to-Z Zero to Production)** | 76 | [Python-Interview-Questions.md](./Python/Python-Interview-Questions.md) | [Priority Guide](./Python/00%20-%20Priority%20Guide/README.md) |
 
 ---
 

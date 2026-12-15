@@ -1,6 +1,6 @@
-# ⚡ Complete Interview Cheat Sheets — Master Hub (896 Q&As across 17 Modules)
+# ⚡ Complete Interview Cheat Sheets — Master Hub (972 Q&As across 18 Modules)
 
-Every single one of the **896 Q&As** across all **17 modules** is covered below — nothing skipped. Open any module for rapid-fire revision with concise answers, Hindi recall, and direct links to the full examples.
+Every single one of the **972 Q&As** across all **18 modules** is covered below — nothing skipped. Open any module for rapid-fire revision with concise answers, Hindi recall, and direct links to the full examples.
 
 | # | Module | Q&As | Complete Cheat Sheet |
 | :-: | :--- | :-: | :--- |
@@ -21,6 +21,7 @@ Every single one of the **896 Q&As** across all **17 modules** is covered below 
 | 15 | **Azure** | 24 | [15 - Azure Cheat Sheet.md](./15%20-%20Azure%20Cheat%20Sheet.md) |
 | 16 | **Advance DevOps (K8s, Terraform, Nginx, SRE)** | 16 | [16 - Advance DevOps Cheat Sheet.md](./16%20-%20Advance%20DevOps%20Cheat%20Sheet.md) |
 | 17 | **English Communication & HR** | 24 | [17 - English Communication and HR Cheat Sheet.md](./17%20-%20English%20Communication%20and%20HR%20Cheat%20Sheet.md) |
+| 18 | **Python (A-to-Z Zero to Production)** | 76 | [18 - Python Cheat Sheet.md](./18%20-%20Python%20Cheat%20Sheet.md) |
 
 ---
 
