@@ -8,6 +8,7 @@ For inspecting data and stats, we often use `db.<collection>.find()`, `db.stats(
 **Key Points:**
 - `show dbs`: Lists all databases that have at least one document.
 - `use <dbName>`: Switches to a database (creates it lazily when data is inserted).
+- `db.createCollection("name")`: Explicitly creates a new collection (useful for options like capped collections or `$jsonSchema` validation; otherwise collections are created automatically on first insert).
 - `show collections`: Lists all collections in the active database.
 - `db.<col>.drop()` deletes a collection; `db.dropDatabase()` deletes the current database.
 
@@ -15,6 +16,7 @@ For inspecting data and stats, we often use `db.<collection>.find()`, `db.stats(
 ```js
 show dbs
 use myapp
+db.createCollection("users")
 show collections
 db.users.find().pretty()
 ```

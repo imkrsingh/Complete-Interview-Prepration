@@ -1,4 +1,4 @@
-# 🔍 Complete Search Index (All 815 Q&As by Module & Category)
+# 🔍 Complete Search Index (All 820 Q&As by Module & Category)
 
 > **GitHub Tip:** Press `Ctrl + F` (or `Cmd + F`) on this page, OR click GitHub's **Outline (☰)** icon at the top-left of this file to jump to any **Module** or **Category**.
 
@@ -549,9 +549,9 @@
 - [DX04 - Matrix and Spiral Traversal (Rotate Image, Set Matrix Zeroes, Spiral Matrix)](./DSA/Answers/09%20-%20Bit%20Manipulation%2C%20Strings%20and%20Advanced%20Trees/DX04%20-%20Matrix%20and%20Spiral%20Traversal%20%28Rotate%20Image%2C%20Set%20Matrix%20Zeroes%2C%20Spiral%20Matrix%29.md)
 - [DX05 - Math, Primes and Shuffling (Pow(x, n), Sieve, Fisher-Yates Shuffle)](./DSA/Answers/09%20-%20Bit%20Manipulation%2C%20Strings%20and%20Advanced%20Trees/DX05%20-%20Math%2C%20Primes%20and%20Shuffling%20%28Pow%28x%2C%20n%29%2C%20Sieve%2C%20Fisher-Yates%20Shuffle%29.md)
 
-## SQL (95 Q&As)
+## SQL (98 Q&As)
 
-### 01 - SQL Fundamentals (8)
+### 01 - SQL Fundamentals (10)
 - [F01 - What is PostgreSQL and how does it differ from MySQL](./Backend/SQL/Answers/01%20-%20SQL%20Fundamentals/F01%20-%20What%20is%20PostgreSQL%20and%20how%20does%20it%20differ%20from%20MySQL.md)
 - [F02 - Difference between Database, Schema and Table](./Backend/SQL/Answers/01%20-%20SQL%20Fundamentals/F02%20-%20Difference%20between%20Database%2C%20Schema%20and%20Table.md)
 - [F03 - Common PostgreSQL Data Types (INT, VARCHAR, TEXT, BOOLEAN, TIMESTAMP, UUID)](./Backend/SQL/Answers/01%20-%20SQL%20Fundamentals/F03%20-%20Common%20PostgreSQL%20Data%20Types%20%28INT%2C%20VARCHAR%2C%20TEXT%2C%20BOOLEAN%2C%20TIMESTAMP%2C%20UUID%29.md)
@@ -560,6 +560,8 @@
 - [F06 - What is DISTINCT and Aliases (AS)](./Backend/SQL/Answers/01%20-%20SQL%20Fundamentals/F06%20-%20What%20is%20DISTINCT%20and%20Aliases%20%28AS%29.md)
 - [F07 - How does NULL handling work (IS NULL, COALESCE, NULLIF)](./Backend/SQL/Answers/01%20-%20SQL%20Fundamentals/F07%20-%20How%20does%20NULL%20handling%20work%20%28IS%20NULL%2C%20COALESCE%2C%20NULLIF%29.md)
 - [F08 - Difference between DELETE, TRUNCATE and DROP](./Backend/SQL/Answers/01%20-%20SQL%20Fundamentals/F08%20-%20Difference%20between%20DELETE%2C%20TRUNCATE%20and%20DROP.md)
+- [F09 - Pattern Matching in SQL (LIKE, ILIKE, Wildcards and Escaping)](./Backend/SQL/Answers/01%20-%20SQL%20Fundamentals/F09%20-%20Pattern%20Matching%20in%20SQL%20%28LIKE%2C%20ILIKE%2C%20Wildcards%20and%20Escaping%29.md)
+- [F10 - ALTER TABLE Commands (ADD, DROP, RENAME, ALTER COLUMN TYPE USING)](./Backend/SQL/Answers/01%20-%20SQL%20Fundamentals/F10%20-%20ALTER%20TABLE%20Commands%20%28ADD%2C%20DROP%2C%20RENAME%2C%20ALTER%20COLUMN%20TYPE%20USING%29.md)
 
 ### 02 - Querying and Aggregates (6)
 - [Q01 - What are Aggregate Functions (COUNT, SUM, AVG, MIN, MAX)](./Backend/SQL/Answers/02%20-%20Querying%20and%20Aggregates/Q01%20-%20What%20are%20Aggregate%20Functions%20%28COUNT%2C%20SUM%2C%20AVG%2C%20MIN%2C%20MAX%29.md)
@@ -604,7 +606,7 @@
 - [T06 - What is a Deadlock and how do you prevent it](./Backend/SQL/Answers/06%20-%20Transactions%20and%20Concurrency/T06%20-%20What%20is%20a%20Deadlock%20and%20how%20do%20you%20prevent%20it.md)
 - [T07 - Difference between Optimistic and Pessimistic Locking](./Backend/SQL/Answers/06%20-%20Transactions%20and%20Concurrency/T07%20-%20Difference%20between%20Optimistic%20and%20Pessimistic%20Locking.md)
 
-### 07 - Performance and Indexing (7)
+### 07 - Performance and Indexing (8)
 - [P01 - What is an Index and how does B-Tree Index work](./Backend/SQL/Answers/07%20-%20Performance%20and%20Indexing/P01%20-%20What%20is%20an%20Index%20and%20how%20does%20B-Tree%20Index%20work.md)
 - [P02 - Composite, Partial and Expression Indexes in PostgreSQL](./Backend/SQL/Answers/07%20-%20Performance%20and%20Indexing/P02%20-%20Composite%2C%20Partial%20and%20Expression%20Indexes%20in%20PostgreSQL.md)
 - [P03 - Specialized Indexes (GIN, GiST, BRIN, Hash)](./Backend/SQL/Answers/07%20-%20Performance%20and%20Indexing/P03%20-%20Specialized%20Indexes%20%28GIN%2C%20GiST%2C%20BRIN%2C%20Hash%29.md)
@@ -612,6 +614,7 @@
 - [P05 - Sequential Scan vs Index Scan vs Index Only Scan](./Backend/SQL/Answers/07%20-%20Performance%20and%20Indexing/P05%20-%20Sequential%20Scan%20vs%20Index%20Scan%20vs%20Index%20Only%20Scan.md)
 - [P06 - What are VACUUM, ANALYZE and Autovacuum in PostgreSQL](./Backend/SQL/Answers/07%20-%20Performance%20and%20Indexing/P06%20-%20What%20are%20VACUUM%2C%20ANALYZE%20and%20Autovacuum%20in%20PostgreSQL.md)
 - [P07 - How to optimize slow SQL queries](./Backend/SQL/Answers/07%20-%20Performance%20and%20Indexing/P07%20-%20How%20to%20optimize%20slow%20SQL%20queries.md)
+- [P08 - Unique Indexes, pg_indexes Catalog and Generating Test Data (generate_series)](./Backend/SQL/Answers/07%20-%20Performance%20and%20Indexing/P08%20-%20Unique%20Indexes%2C%20pg_indexes%20Catalog%20and%20Generating%20Test%20Data%20%28generate_series%29.md)
 
 ### 08 - JSON and Modern Features (5)
 - [J01 - Difference between JSON and JSONB in PostgreSQL](./Backend/SQL/Answers/08%20-%20JSON%20and%20Modern%20Features/J01%20-%20Difference%20between%20JSON%20and%20JSONB%20in%20PostgreSQL.md)
@@ -676,7 +679,7 @@
 - [SR04 - Scaling PostgreSQL (Read Replicas vs Sharding)](./Backend/SQL/Answers/15%20-%20Senior%20Topics/SR04%20-%20Scaling%20PostgreSQL%20%28Read%20Replicas%20vs%20Sharding%29.md)
 - [SR05 - High Availability and Failover in PostgreSQL](./Backend/SQL/Answers/15%20-%20Senior%20Topics/SR05%20-%20High%20Availability%20and%20Failover%20in%20PostgreSQL.md)
 
-## MongoDB (70 Q&As)
+## MongoDB (72 Q&As)
 
 ### 01 - MongoDB Fundamentals (7)
 - [MF01 - What is MongoDB and why use it](./Backend/MongoDB/Answers/01%20-%20MongoDB%20Fundamentals/MF01%20-%20What%20is%20MongoDB%20and%20why%20use%20it.md)
@@ -687,7 +690,7 @@
 - [MF06 - Basic CRUD Operations (insert, find, update, delete)](./Backend/MongoDB/Answers/01%20-%20MongoDB%20Fundamentals/MF06%20-%20Basic%20CRUD%20Operations%20%28insert%2C%20find%2C%20update%2C%20delete%29.md)
 - [MF07 - MongoDB Shell (mongosh) Common Commands](./Backend/MongoDB/Answers/01%20-%20MongoDB%20Fundamentals/MF07%20-%20MongoDB%20Shell%20%28mongosh%29%20Common%20Commands.md)
 
-### 02 - Querying and Update Operators (7)
+### 02 - Querying and Update Operators (9)
 - [MQ01 - Comparison Operators ($eq, $ne, $gt, $lt, $in, $nin)](./Backend/MongoDB/Answers/02%20-%20Querying%20and%20Update%20Operators/MQ01%20-%20Comparison%20Operators%20%28%24eq%2C%20%24ne%2C%20%24gt%2C%20%24lt%2C%20%24in%2C%20%24nin%29.md)
 - [MQ02 - Logical and Element Operators ($and, $or, $not, $exists, $type)](./Backend/MongoDB/Answers/02%20-%20Querying%20and%20Update%20Operators/MQ02%20-%20Logical%20and%20Element%20Operators%20%28%24and%2C%20%24or%2C%20%24not%2C%20%24exists%2C%20%24type%29.md)
 - [MQ03 - Array Query Operators ($all, $elemMatch, $size)](./Backend/MongoDB/Answers/02%20-%20Querying%20and%20Update%20Operators/MQ03%20-%20Array%20Query%20Operators%20%28%24all%2C%20%24elemMatch%2C%20%24size%29.md)
@@ -695,6 +698,8 @@
 - [MQ05 - Projection, Sorting, Skipping and Limiting](./Backend/MongoDB/Answers/02%20-%20Querying%20and%20Update%20Operators/MQ05%20-%20Projection%2C%20Sorting%2C%20Skipping%20and%20Limiting.md)
 - [MQ06 - Upsert in MongoDB (updateOne with upsert true)](./Backend/MongoDB/Answers/02%20-%20Querying%20and%20Update%20Operators/MQ06%20-%20Upsert%20in%20MongoDB%20%28updateOne%20with%20upsert%20true%29.md)
 - [MQ07 - Difference between find(), findOne() and countDocuments()](./Backend/MongoDB/Answers/02%20-%20Querying%20and%20Update%20Operators/MQ07%20-%20Difference%20between%20find%28%29%2C%20findOne%28%29%20and%20countDocuments%28%29.md)
+- [MQ08 - Pattern Matching with $regex (Case-Insensitive Search and Index Impact)](./Backend/MongoDB/Answers/02%20-%20Querying%20and%20Update%20Operators/MQ08%20-%20Pattern%20Matching%20with%20%24regex%20%28Case-Insensitive%20Search%20and%20Index%20Impact%29.md)
+- [MQ09 - Bulk Writes in MongoDB (bulkWrite Ordered vs Unordered)](./Backend/MongoDB/Answers/02%20-%20Querying%20and%20Update%20Operators/MQ09%20-%20Bulk%20Writes%20in%20MongoDB%20%28bulkWrite%20Ordered%20vs%20Unordered%29.md)
 
 ### 03 - Data Modeling and Relationships (6)
 - [MD01 - Embedded vs Referenced Documents (One-to-One, One-to-Many)](./Backend/MongoDB/Answers/03%20-%20Data%20Modeling%20and%20Relationships/MD01%20-%20Embedded%20vs%20Referenced%20Documents%20%28One-to-One%2C%20One-to-Many%29.md)
@@ -730,7 +735,7 @@
 - [MG04 - Population in Mongoose (populate, nested, virtual populate)](./Backend/MongoDB/Answers/06%20-%20Mongoose%20ODM%20%28Node.js%29/MG04%20-%20Population%20in%20Mongoose%20%28populate%2C%20nested%2C%20virtual%20populate%29.md)
 - [MG05 - What is lean() and select() in Mongoose](./Backend/MongoDB/Answers/06%20-%20Mongoose%20ODM%20%28Node.js%29/MG05%20-%20What%20is%20lean%28%29%20and%20select%28%29%20in%20Mongoose.md)
 - [MG06 - Virtuals, Statics and Instance Methods in Mongoose](./Backend/MongoDB/Answers/06%20-%20Mongoose%20ODM%20%28Node.js%29/MG06%20-%20Virtuals%2C%20Statics%20and%20Instance%20Methods%20in%20Mongoose.md)
-- [MG07 - Difference between updateOne() and findOneAndUpdate()](./Backend/MongoDB/Answers/06%20-%20Mongoose%20ODM%20%28Node.js%29/MG07%20-%20Difference%20between%20updateOne%28%29%20and%20findOneAndUpdate%28%29.md)
+- [MG07 - Difference between updateOne(), updateMany() and findOneAndUpdate()](./Backend/MongoDB/Answers/06%20-%20Mongoose%20ODM%20%28Node.js%29/MG07%20-%20Difference%20between%20updateOne%28%29%20and%20findOneAndUpdate%28%29.md)
 - [MG08 - Handling Mongoose Errors (CastError, ValidationError, 11000)](./Backend/MongoDB/Answers/06%20-%20Mongoose%20ODM%20%28Node.js%29/MG08%20-%20Handling%20Mongoose%20Errors%20%28CastError%2C%20ValidationError%2C%2011000%29.md)
 
 ### 07 - Transactions and Concurrency (5)

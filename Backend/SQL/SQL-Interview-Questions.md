@@ -1,4 +1,4 @@
-# PostgreSQL & SQL Complete A to Z Interview Questions (95 Questions)
+# PostgreSQL & SQL Complete A to Z Interview Questions (98 Questions)
 
 Based on *PostgreSQL Complete A to Z Interview Guide* (Beginner to Senior). Every question links to its simple interview answer in [`Answers/`](./Answers).
 
@@ -11,6 +11,8 @@ Based on *PostgreSQL Complete A to Z Interview Guide* (Beginner to Senior). Ever
 6. [F06 - What is DISTINCT and Aliases (AS)](./Answers/01%20-%20SQL%20Fundamentals/F06%20-%20What%20is%20DISTINCT%20and%20Aliases%20%28AS%29.md)
 7. [F07 - How does NULL handling work (IS NULL, COALESCE, NULLIF)](./Answers/01%20-%20SQL%20Fundamentals/F07%20-%20How%20does%20NULL%20handling%20work%20%28IS%20NULL%2C%20COALESCE%2C%20NULLIF%29.md)
 8. [F08 - Difference between DELETE, TRUNCATE and DROP](./Answers/01%20-%20SQL%20Fundamentals/F08%20-%20Difference%20between%20DELETE%2C%20TRUNCATE%20and%20DROP.md)
+9. [F09 - Pattern Matching in SQL (LIKE, ILIKE, Wildcards and Escaping)](./Answers/01%20-%20SQL%20Fundamentals/F09%20-%20Pattern%20Matching%20in%20SQL%20%28LIKE%2C%20ILIKE%2C%20Wildcards%20and%20Escaping%29.md)
+10. [F10 - ALTER TABLE Commands (ADD, DROP, RENAME, ALTER COLUMN TYPE USING)](./Answers/01%20-%20SQL%20Fundamentals/F10%20-%20ALTER%20TABLE%20Commands%20%28ADD%2C%20DROP%2C%20RENAME%2C%20ALTER%20COLUMN%20TYPE%20USING%29.md)
 
 ## Phase 2: Querying and Aggregates
 9. [Q01 - What are Aggregate Functions (COUNT, SUM, AVG, MIN, MAX)](./Answers/02%20-%20Querying%20and%20Aggregates/Q01%20-%20What%20are%20Aggregate%20Functions%20%28COUNT%2C%20SUM%2C%20AVG%2C%20MIN%2C%20MAX%29.md)
@@ -63,6 +65,7 @@ Based on *PostgreSQL Complete A to Z Interview Guide* (Beginner to Senior). Ever
 46. [P05 - Sequential Scan vs Index Scan vs Index Only Scan](./Answers/07%20-%20Performance%20and%20Indexing/P05%20-%20Sequential%20Scan%20vs%20Index%20Scan%20vs%20Index%20Only%20Scan.md)
 47. [P06 - What are VACUUM, ANALYZE and Autovacuum in PostgreSQL](./Answers/07%20-%20Performance%20and%20Indexing/P06%20-%20What%20are%20VACUUM%2C%20ANALYZE%20and%20Autovacuum%20in%20PostgreSQL.md)
 48. [P07 - How to optimize slow SQL queries](./Answers/07%20-%20Performance%20and%20Indexing/P07%20-%20How%20to%20optimize%20slow%20SQL%20queries.md)
+49. [P08 - Unique Indexes, pg_indexes Catalog and Generating Test Data (generate_series)](./Answers/07%20-%20Performance%20and%20Indexing/P08%20-%20Unique%20Indexes%2C%20pg_indexes%20Catalog%20and%20Generating%20Test%20Data%20%28generate_series%29.md)
 
 ## Phase 8: JSON and Modern Features
 49. [J01 - Difference between JSON and JSONB in PostgreSQL](./Answers/08%20-%20JSON%20and%20Modern%20Features/J01%20-%20Difference%20between%20JSON%20and%20JSONB%20in%20PostgreSQL.md)

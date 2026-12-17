@@ -5,9 +5,9 @@ PostgreSQL has built-in functions to format text, work with dates, and do math d
 
 **Key Points:**
 - **String:** `LOWER()`, `UPPER()`, `TRIM()`, `LENGTH()`, `SUBSTRING()`, `SPLIT_PART()`.
-- **Date/Time:** `NOW()`, `CURRENT_DATE`, `EXTRACT(YEAR FROM col)`, `DATE_TRUNC('month', col)`.
-- **Math:** `ROUND(num, 2)`, `CEIL()`, `FLOOR()`, `ABS()`, `MOD()`.
-- **PostgreSQL Tip:** `||` is a handy shortcut for concatenating strings (e.g., `first_name || ' ' || last_name`).
+- **Date/Time:** `NOW()`, `CURRENT_DATE`, `CURRENT_TIME`, `CURRENT_TIMESTAMP`, `EXTRACT(YEAR FROM col)`, `DATE_TRUNC('month', col)`.
+- **Math:** `ROUND(num, 2)`, `TRUNC(num)` (cuts decimals without rounding), `CEIL()`, `FLOOR()`, `ABS()`, `MOD()`.
+- **PostgreSQL Tip:** `||` concatenates strings (`first_name || ' ' || last_name`), and `::` casts types quickly (`AVG(price)::INT` or `CAST(price AS INT)`).
 
 **Example:**
 ```sql

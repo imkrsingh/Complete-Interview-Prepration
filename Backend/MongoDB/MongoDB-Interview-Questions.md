@@ -1,4 +1,4 @@
-# MongoDB & Mongoose Complete A to Z Interview Questions (70 Questions)
+# MongoDB & Mongoose Complete A to Z Interview Questions (72 Questions)
 
 Beginner to Senior MongoDB interview preparation — every question links to its simple interview answer in [`Answers/`](./Answers).
 
@@ -19,6 +19,8 @@ Beginner to Senior MongoDB interview preparation — every question links to its
 12. [MQ05 - Projection, Sorting, Skipping and Limiting](./Answers/02%20-%20Querying%20and%20Update%20Operators/MQ05%20-%20Projection%2C%20Sorting%2C%20Skipping%20and%20Limiting.md)
 13. [MQ06 - Upsert in MongoDB (updateOne with upsert true)](./Answers/02%20-%20Querying%20and%20Update%20Operators/MQ06%20-%20Upsert%20in%20MongoDB%20%28updateOne%20with%20upsert%20true%29.md)
 14. [MQ07 - Difference between find(), findOne() and countDocuments()](./Answers/02%20-%20Querying%20and%20Update%20Operators/MQ07%20-%20Difference%20between%20find%28%29%2C%20findOne%28%29%20and%20countDocuments%28%29.md)
+15. [MQ08 - Pattern Matching with $regex (Case-Insensitive Search and Index Impact)](./Answers/02%20-%20Querying%20and%20Update%20Operators/MQ08%20-%20Pattern%20Matching%20with%20%24regex%20%28Case-Insensitive%20Search%20and%20Index%20Impact%29.md)
+16. [MQ09 - Bulk Writes in MongoDB (bulkWrite Ordered vs Unordered)](./Answers/02%20-%20Querying%20and%20Update%20Operators/MQ09%20-%20Bulk%20Writes%20in%20MongoDB%20%28bulkWrite%20Ordered%20vs%20Unordered%29.md)
 
 ## Phase 3: Data Modeling and Relationships
 15. [MD01 - Embedded vs Referenced Documents (One-to-One, One-to-Many)](./Answers/03%20-%20Data%20Modeling%20and%20Relationships/MD01%20-%20Embedded%20vs%20Referenced%20Documents%20%28One-to-One%2C%20One-to-Many%29.md)
@@ -54,7 +56,7 @@ Beginner to Senior MongoDB interview preparation — every question links to its
 39. [MG04 - Population in Mongoose (populate, nested, virtual populate)](./Answers/06%20-%20Mongoose%20ODM%20%28Node.js%29/MG04%20-%20Population%20in%20Mongoose%20%28populate%2C%20nested%2C%20virtual%20populate%29.md)
 40. [MG05 - What is lean() and select() in Mongoose](./Answers/06%20-%20Mongoose%20ODM%20%28Node.js%29/MG05%20-%20What%20is%20lean%28%29%20and%20select%28%29%20in%20Mongoose.md)
 41. [MG06 - Virtuals, Statics and Instance Methods in Mongoose](./Answers/06%20-%20Mongoose%20ODM%20%28Node.js%29/MG06%20-%20Virtuals%2C%20Statics%20and%20Instance%20Methods%20in%20Mongoose.md)
-42. [MG07 - Difference between updateOne() and findOneAndUpdate()](./Answers/06%20-%20Mongoose%20ODM%20%28Node.js%29/MG07%20-%20Difference%20between%20updateOne%28%29%20and%20findOneAndUpdate%28%29.md)
+42. [MG07 - Difference between updateOne(), updateMany() and findOneAndUpdate()](./Answers/06%20-%20Mongoose%20ODM%20%28Node.js%29/MG07%20-%20Difference%20between%20updateOne%28%29%20and%20findOneAndUpdate%28%29.md)
 43. [MG08 - Handling Mongoose Errors (CastError, ValidationError, 11000)](./Answers/06%20-%20Mongoose%20ODM%20%28Node.js%29/MG08%20-%20Handling%20Mongoose%20Errors%20%28CastError%2C%20ValidationError%2C%2011000%29.md)
 
 ## Phase 7: Transactions and Concurrency
